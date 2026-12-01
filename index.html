@@ -1,0 +1,1092 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Título SEO: idealmente entre 50 y 60 caracteres, con la palabra clave principal -->
+    <title>Devoción a la Preciosa Sangre | Oraciones, Historia y Reflexiones</title>
+
+    <!-- Meta Description: resumen atractivo para los resultados de Google (140-160 caracteres) -->
+    <meta name="description" content="Conoce la devoción a la Preciosa Sangre: su origen, significado espiritual, oraciones, letanías y meditaciones para acompañar tu vida de fe.">
+
+    <!-- Palabras clave de apoyo (Google casi no las usa para rankear, pero ayudan como referencia interna) -->
+    <meta name="keywords" content="devocion a la preciosa sangre, oracion a la preciosa sangre, coronilla de la preciosa sangre, letanias, espiritualidad">
+
+    <!-- Control de indexación -->
+    <meta name="robots" content="index, follow">
+
+
+
+    <!-- Open Graph (para que se vea bien al compartir el enlace en WhatsApp, Facebook, etc.) -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_MX">
+    <meta property="og:title" content="Devoción a la Preciosa Sangre | Oraciones y Reflexiones">
+    <meta property="og:description" content="Espacio dedicado a la historia, oraciones y meditaciones de la devoción a la Preciosa Sangre.">
+
+
+    <!-- Datos estructurados (Schema.org en formato JSON-LD) para ayudar a Google a entender el sitio -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Devoción a la Preciosa Sangre",
+      "inLanguage": "es"
+    }
+    </script>
+    <style>
+        /* Variables de color y tipografía */
+        :root {
+            --color-primario: #6e1414;     /* Rojo borgoña profundo */
+            --color-secundario: #b8860b;   /* Dorado antiguo */
+            --color-fondo: #faf8f5;        /* Crema cálido */
+            --color-texto: #2c2c2c;        /* Gris oscuro para lectura */
+            --color-blanco: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background-color: var(--color-fondo);
+            color: var(--color-texto);
+            line-height: 1.7;
+        }
+
+        /* Navegación */
+        header {
+            background-color: var(--color-primario);
+            color: var(--color-blanco);
+            padding: 1rem 5%;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+
+        .logo {
+            font-size: 1.4rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+            color: var(--color-blanco);
+            text-decoration: none;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        nav a {
+            color: var(--color-blanco);
+            text-decoration: none;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 0.95rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--color-secundario);
+        }
+
+        /* Sección Principal (Hero) */
+        .hero {
+            background: linear-gradient(rgba(74, 14, 14, 0.85), rgba(74, 14, 14, 0.85)), 
+                        url('https://via.placeholder.com/1600x800/4a0e0e/ffffff?text=Imagen+de+Fondo+Aqui') center/cover;
+            color: var(--color-blanco);
+            text-align: center;
+            padding: 6rem 1.5rem;
+            border-bottom: 4px solid var(--color-secundario);
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+            font-weight: normal;
+        }
+
+        .hero p {
+            max-width: 700px;
+            margin: 0 auto 2rem auto;
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--color-secundario);
+            color: var(--color-blanco);
+            padding: 0.8rem 2rem;
+            text-decoration: none;
+            border-radius: 4px;
+            font-family: 'Segoe UI', sans-serif;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #966d08;
+        }
+
+        /* Contenedor General */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 4rem 1.5rem;
+        }
+
+        .section-title {
+            text-align: center;
+            color: var(--color-primario);
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .divider {
+            width: 80px;
+            height: 3px;
+            background-color: var(--color-secundario);
+            margin: 0 auto 2.5rem auto;
+        }
+
+        /* Tarjetas de Contenido */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background: var(--color-blanco);
+            padding: 2rem;
+            border-radius: 6px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+            border-top: 3px solid var(--color-primario);
+        }
+
+        .card h3 {
+            color: var(--color-primario);
+            margin-bottom: 1rem;
+        }
+
+        /* Bloque de Oración / Texto Destacado */
+        .oracion-box {
+            background-color: var(--color-blanco);
+            border-left: 5px solid var(--color-secundario);
+            padding: 2.5rem;
+            margin: 2rem 0;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            font-style: italic;
+        }
+
+        /* Pie de página */
+        footer {
+            background-color: #2b0808;
+            color: #d4c5c5;
+            text-align: center;
+            padding: 2.5rem 1.5rem;
+            font-family: 'Segoe UI', sans-serif;
+            font-size: 0.9rem;
+        }
+
+        /* Responsividad básica */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ENCABEZADO Y MENÚ -->
+    <header>
+        <a href="#" class="logo">DEVOCION A LA PRECIOSA SANGRE</a>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#historia">Historia</a></li>
+                <li><a href="#oraciones">Oraciones</a></li>
+                <li><a href="#recursos">Recursos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- PORTADA / HERO -->
+    <section id="inicio" class="hero">
+        <h1>DEVOCION A LA PRECIOSA SANGRE</h1>
+        <p>La devocion mas importante de los ultimos tiempos</p>
+        <a href="#oraciones" class="btn">[Texto del Botón, ej. Ir a las Oraciones]</a>
+    </section>
+
+    <!-- SECCIÓN 1: HISTORIA / SIGNIFICADO -->
+    <section id="historia" class="container">
+        <h2 class="section-title">[Historia y Significado]</h2>
+        <div class="divider"></div>
+        <p style="margin-bottom: 1.5rem;">
+            La Devoción a la Precio-sísima Sangre de Nuestro Señor Jesucristo no es algo nuevo en la Iglesia Católica. Es tan antgua como el Primer Jueves Santo, cuando Jesu-cristo instituyó el Sacerdocio y la Santa Eucaristía. Mientras la Iglesia continúe celebrando la Santa Misa, en obediencia al mandato del Señor: “Hagan esto en conmemoración Mía.” (Lc. 22, 19), mantendrá a través del tiempo la Devoción a la Preciosa Sangre y Cuerpo de Nuestro Señor Jesucristo. Ella ofrece un Sacrificio Vivo, un Memorial Perpetuo de Su Pasión, que demuestra la inmensidad del Amor de Jesucristo por nosotros. El Rosario a la Preciosa Sangre con Devoción a las Santas Llagas del Señor Jesús, es un regalo espiritual de inestimable valor para estos tiempos tan difíciles. Lo que hace muy poderoso este Rosario es que enfocamos toda nuestra atención en el Señor Crucificado, y nos ponemos ante la Cruz de Jesús con nuestra Madre Santísima, la Virgen Dolorosa, Co-rredentora, Abogada y Medianera de todas las Gracias. Nuestra mirada se posa en las Cinco Llagas de Jesús y en la Sangre y Agua que brotaron de ellas. Nadie que sea devoto de las Llagas y Sangre de Jesús puede perderse. Los dardos del maligno no pueden tocarle. Así como el Ángel de la Muerte no visitó las casas de los israelitas marcadas con la sangre de los corderos (Cf. Ex. 12, 1-36); así también, el Señor asegura la protección, seguridad y libertad de aquellos que honran Sus Llagas y Su Sangre. Un joven nigeriano con una larga historia de devoción a la Virgen María sostiene que por casi diez años, ha recibido Mensajes de Cristo, de la Virgen María y de los Ángeles, sobre una nueva Devoción a la Preciosa Sangre de Jesús, a fin de detener lo que él describe como un ‘Castigo’ por venir. Su nombre es Bernabé Nwoye, del remoto pueblo de Olo, en el Estado de Enugu, en Nigeria. En Julio de 1995, exactamente a las 3:00 de la tarde, hora de la Divina Misericordia, Nuestro Señor lo llamó por primera vez y le pidió que adorara Su Preciosa Sangre y lo consolara de todos los ultrajes cometidos contra ella. Dos años después, el Señor le enseñó el Rosario a la Sangre Preciosa (en una visión), y todas las plegarias que lo componen. Los mensajes, oraciones e himnos, lo mismo que las instrucciones, dados directamente por Nuestro Señor, Su Madre María, Ángeles y Santos, entre 1997 y 2001, constituyen la Devoción a la Preciosísima Sangre
+        </p>
+        
+    </section>
+
+    <!-- SECCIÓN 2: TARJETAS / PILARES -->
+    <section style="background-color: #f2ede4;">
+        <div class="container">
+            <h2 class="section-title">[Elementos de la Devoción]</h2>
+            <div class="divider"></div>
+            <div class="grid">
+                <div class="card">
+                    <h3>[EL ROSARIO]</h3>
+                    <p>[Éste fue enseñado a Bernabé Nwoye después de haber presenciado toda la Pasión de Nuestro Señor, desde Getsemaní hasta la Resurrección. Jesús se le apareció y le entregó un Rosario para honrar a la Preciosa Sangre. Este Rosario estaba confeccionado como los demás Rosarios, excepto que en vez de diez cuentas, tenía doce cuentas rojas, y las cuentas que las separaban eran blancas, representando las doce Tribus de Israel, que significa el mundo entero. El Rosario a la Preciosa Sangre, debe ser rezado inmediatamente después del Santo Rosario a la Virgen, y consiste en Cinco Misterios relacionados con las Cinco Llagas de Cristo]</p>
+                </div>
+                <div class="card">
+                    <h3>[CONSOLACIÓN]</h3>
+                    <p>[El segundo componente de la Devoción le fue entregado el 23 de Junio de 1997. Estas oraciones son específicamente dirigidas al Padre Eterno y a Su Hijo Unigénito. Esta segunda parte de la Devoción busca aplacar al Padre y al Hijo por las ingratitudes del mundo, por las blasfemias y negli-gencias a la Preciosa Sangre, que tienen lugar en la Iglesia, en nuestras vidas y en la sociedad en general.]</p>
+                </div>
+                <div class="card">
+                    <h3>[ADORACIÓN]</h3>
+                    <p>[En la tercera parte de esta Devoción, encontramos siete oraciones que adoran, glorifican y hacen peticiones a la Sangre Preciosa. Nuestro Señor reveló estas oraciones el 23 de junio de 1997, junto con las Oraciones de Consolación. Las peticiones son por la Iglesia Católica, su jerarquía, el clero y todos los fieles. Se pide también por los pecadores empedernidos, las almas del purgatorio y por los bebés abortados, para que reciban los bene-ficios de la Sangre Preciosa.]</p>
+                </div>
+                <div class="card">
+                    <h3>[REPARACIÓN]</h3>
+                    <p>[La cuarta parte de esta Devoción, fue revelada durante una visión de Jesús Crucificado, el 10 de diciembre de 1998. En Siete Angustiosos Llamados, Jesús describe los pecados de la Iglesia y del mundo en general, que Lo mantienen místicamente Crucificado. Estos pecados incluyen agravios y ofensas durante la Santa Misa, negligencia de los Sacramentos, modas inmodestas, avaricia, codicia, lujuria, etc., los cuales son causa de que millones de personas caigan al infierno. Esta parte de la Devoción consuela a la Santísima Trinidad, por las ofensas que Le inflige la humanidad.]</p>
+                </div>
+                <div class="card">
+                    <h3>[INTERSECIÓN]</h3>
+                    <p>[En la quinta parte de esta Devoción, están las oraciones especiales de intercesión, llamadas ‘Oraciones Místicas’. Éstas son oraciones muy eficaces, enseñadas por Nuestro Señor durante el mes de Julio de 1998. Nuestro Señor le reveló a Bernabé Nwoye, que estas oraciones son las mismas que Él pronunció por toda la humanidad durante Su Pasión, y antes de exhalar Su Último Aliento, para que las recemos diariamente.]</p>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 3: ORACIONES / TEXTOS DESTACADOS -->
+    <section id="oraciones" class="container">
+        <h2 class="section-title">[Oraciones y Letanías]</h2>
+        <div class="divider"></div>
+        
+        <div class="oracion-box">
+            <h3 style="font-style: normal; color: var(--color-primario); margin-bottom: 1rem;">[ROSARIO DE LA PRECIOSA SANGRE]</h3>
+            <p>
+                [Este Rosario tiene 5 Misterios y 12 cuentas en cada Misterio.<br>
+<br>
+ Por la Señal de la Santa Cruz…<br>
+Oración al Espíritu Santo <br>
+V: ¡Ven, Espíritu Santo! Llena los corazones de Tus fieles.<br>
+R: Y enciende en ellos el Fuego de Tu Amor.<br>
+V: Envía Tu Espíritu para darnos nueva vida.<br>
+R: Y renovarás la faz de la Tierra.<br>
+V: ¡Oh, Dios! Que iluminas e instruyes los corazones de Tus fieles con la Luz del Espíritu Santo: Con-cédenos saborear las cosas Rectas según ese Tu Espíritu, y gozar para siempre de la Dulzura del Bien y de Sus Divinos Consuelos. Te lo pedimos por Jesucristo, nuestro Señor.<br>
+R: Amén.<br>
+<br>
+Creo en un solo Dios, Padre Todopoderoso... <br>
+(Inclinando la cabeza)<br>
+¡Qué la Preciosa Sangre que brota de la Sagrada Cabeza de nuestro Señor Jesucristo, Templo de la Divina Sabiduría, Tabernáculo del Divino Cono-cimiento, y Luz del Cielo y de la Tierra, nos cubra ahora y por siempre! Amén.<br>
+V: ¡Oh, Preciosísima Sangre de Jesucristo!<br>
+R: ¡Sana las Heridas del Sacratísimo Corazón de Jesús!<br>
+Padre Nuestro y tres Ave Marías.<br>
+Gloria al Padre, y al Hijo, y al Espíritu Santo...<br>
+<br>
+(Inclinando la cabeza)<br>
+¡Qué la Preciosa Sangre que brota de la Sagrada Cabeza de nuestro Señor Jesucristo, Templo de la Divina Sabiduría, Tabernáculo del Divino Cono-cimiento, y Luz del Cielo y de la Tierra, nos cubra ahora y por siempre! Amén.<br>
+<br>
+
+1º MISTERIO<br>
+La Mano Derecha de Nuestro Señor
+Jesús es Clavada<br>
+(Pausa para breve meditación)<br>
+Oración: ¡Por la Preciosa Llaga de Tu Mano derecha, y por el Dolor causado por el clavo que la atravesó, la Sangre Preciosa que brota de ella, salve a los pecadores del mundo entero y convierta a muchas almas! Amén.<br>
+V: ¡Oh, Preciosísima Sangre de Jesucristo!<br>
+R: ¡Sana las Heridas del Sacratísimo Corazón de Jesús!<br>
+Padre Nuestro y Ave María.<br>
+Se repite DOCE VECES:<br>
+V: ¡Sangre Preciosa de Jesucristo!<br>
+R: ¡Sálvanos a nosotros y al mundo entero!<br>
+Gloria al Padre, y al Hijo, y al Espíritu Santo…<br>
+(Inclinando la cabeza)<br>
+¡Qué la Preciosa Sangre que brota de la Sagrada Cabeza de nuestro Señor Jesucristo, Templo de la Divina Sabiduría, Tabernáculo del Divino Cono-cimiento, y Luz del Cielo y de la Tierra, nos cubra ahora y por siempre! Amén.<br>
+<br>
+2º MISTERIO<br>
+La Mano Izquierda de Nuestro Señor
+Jesús es Clavada<br>
+(Pausa para breve meditación)<br>
+Oración: ¡Por la Preciosa Llaga de Tu Mano izquierda, y por el Dolor causado por el clavo que la atravesó, la Sangre Preciosa que brota de ella, salve a las Almas del Purgatorio y proteja a los moribundos de los ataques de los espíritus infernales! Amén.
+V: ¡Oh, Preciosísima Sangre de Jesucristo!<br>
+R: ¡Sana las Heridas del Sacratísimo Corazón de Jesús!<br>
+Padre Nuestro y Ave María.<br>
+Se repite DOCE VECES:<br>
+V: ¡Sangre Preciosa de Jesucristo!<br>
+R: ¡Sálvanos a nosotros y al mundo entero!<br>
+Gloria al Padre, y al Hijo, y al Espíritu Santo…<br>
+(Inclinando la cabeza)<br>
+¡Qué la Preciosa Sangre que brota de la Sagrada Cabeza de nuestro Señor Jesucristo, Templo de la Divina Sabiduría, Tabernáculo del Divino Cono-cimiento, y Luz del Cielo y de la Tierra, nos cubra ahora y por siempre! Amén.<br>
+<br>
+3º MISTERIO<br>
+El Pie Derecho de Nuestro Señor
+Jesús es Clavado<br>
+(Pausa para breve meditación)<br>
+Oración: ¡Por la Preciosa Llaga de Tu Pie derecho, y por el Dolor causado por el clavo que lo atravesó, la Sangre Preciosa que brota de ella, cubra los cimientos de la Iglesia Católica contra los planes del reino oculto y de los hombres malignos! Amén.<br>
+V: ¡Oh, Preciosísima Sangre de Jesucristo!<br>
+R: ¡Sana las Heridas del Sacratísimo Corazón de Jesús!<br>
+Padre Nuestro y Ave María.<br>
+Se repite DOCE VECES:<br>
+V: ¡Sangre Preciosa de Jesucristo!<br>
+R: ¡Sálvanos a nosotros y al mundo entero!<br>
+Gloria al Padre, y al Hijo, y al Espíritu Santo…<br>
+(Inclinando la cabeza)<br>
+¡Qué la Preciosa Sangre que brota de la Sagrada Cabeza de nuestro Señor Jesucristo, Templo de la Divina Sabiduría, Tabernáculo del Divino Cono-cimiento, y Luz del Cielo y de la Tierra, nos cubra ahora y por siempre! Amén.<br>
+<br>
+4º MISTERIO<br>
+El Pie Izquierdo de Nuestro Señor
+Jesús es Clavado<br>
+(Pausa para breve meditación)<br>
+Oración: ¡Por la Preciosa Llaga de Tu Pie izquierdo, y por el Dolor causado por el clavo que lo atravesó, la Sangre Preciosa que brota de ella, nos proteja en todos nuestros caminos, de los planes y ataques de los espíritus malignos, y de sus agentes! Amén.<br>
+V: ¡Oh, Preciosísima Sangre de Jesucristo!<br>
+R: ¡Sana las Heridas del Sacratísimo Corazón de Jesús!<br>
+Padre Nuestro y Ave María.<br>
+Se repite DOCE VECES:<br>
+V: ¡Sangre Preciosa de Jesucristo!<br>
+R: ¡Sálvanos a nosotros y al mundo entero!<br>
+Gloria al Padre, y al Hijo, y al Espíritu Santo…<br>
+(Inclinando la cabeza)<br>
+¡Qué la Preciosa Sangre que brota de la Sagrada Cabeza de nuestro Señor Jesucristo, Templo de la Divina Sabiduría, Tabernáculo del Divino Cono-cimiento, y Luz del Cielo y de la Tierra, nos cubra ahora y por siempre! Amén.<br>
+<br>
+5º MISTERIO<br>
+El Sagrado Costado de Nuestro Señor
+Jesús es Traspasado <br>
+(Pausa para breve meditación)<br>
+Oración: ¡Por la Preciosa Llaga de Tu Sagrado Costado, y por el Dolor causado por la lanza que lo atravesó, la Preciosa Sangre y Agua que brotan de ella, sane a los enfermos, resucite a los muertos, solucione nuestros problemas presentes, y nos enseñe el camino hacia nuestro Dios, para la gloria eterna! Amén.<br>
+V: ¡Oh, Preciosísima Sangre de Jesucristo!<br>
+R: ¡Sana las Heridas del Sacratísimo Corazón de Jesús!<br>
+Padre Nuestro y Ave María.<br>
+Se repite DOCE VECES:<br>
+V: ¡Sangre Preciosa de Jesucristo!<br>
+R: ¡Sálvanos a nosotros y al mundo entero!<br>
+Gloria al Padre, y al Hijo, y al Espíritu Santo…<br>
+(Inclinando la cabeza)<br>
+¡Qué la Preciosa Sangre que brota de la Sagrada Cabeza de nuestro Señor Jesucristo, Templo de la Divina Sabiduría, Tabernáculo del Divino Cono-cimiento, y Luz del Cielo y de la Tierra, nos cubra ahora y por siempre! Amén.<br>
+<br>
+En las tres últimas cuentas del Rosario se reza:<br>
+V: ¡Oh, Preciosísima Sangre de Jesucristo!<br>
+R: ¡Sana las Heridas del Sacratísimo Corazón de Jesús! (TRES VECES).<br>
+Una Salve a la Santísima Virgen por la conversión de todos nosotros, pecadores:<br>
+¡Dios Te Salve, Reina y Madre!...<br>
+<br>
+Oración:<br>
+¡Oh, Preciosísima Sangre de Jesucristo! Te honramos, Te alabamos y Te adoramos, por Tu obra de Eterna Alianza que trae paz a la humanidad. Sana las Heridas del Sacratísimo Cora-zón de Jesús, consuela al Padre Todopoderoso en Su Trono, y lava los pecados del mundo entero. Que todos Te reverencien, ¡oh, Preciosa Sangre!, ten Misericordia. Amén.<br>
+ Sacratísimo Corazón de Jesús.<br>
+Ten Misericordia de nosotros.<br>
+ Inmaculado Corazón de María.<br>
+ San José, Esposo de la Virgen María.<br>
+ Santos Pedro y Pablo.<br>
+ San Juan, al pie de la Cruz.<br>
+ Santa María Magdalena.<br>
+ Todos nuestros intercesores en el Cielo.<br>
+ Todos los grandes Santos y Santas de Nuestro Señor.<br>
+ Todos los Coros Celestiales, Legión An-gélica de María.<br>
+<br>
+LETANÍAS DE LA PRECIOSÍSIMA SANGRE
+DE JESUCRISTO<br>
+<br>
+Señor, ten piedad Señor, ten piedad
+de nosotros. de nosotros.<br>
+Cristo, ten piedad Cristo, ten piedad
+de nosotros. de nosotros.<br>
+Señor, ten piedad Señor, ten piedad
+de nosotros. de nosotros.<br>
+Cristo, óyenos. Cristo, escúchanos con bondad.<br>
+Dios, Padre Celestial. Ten piedad de nosotros.<br>
+Dios, Hijo Redentor del mundo. Ten piedad de...<br>
+Dios, Espíritu Santo. Ten piedad de nosotros.<br>
+Santísima Trinidad, Un Solo Dios. Ten piedad de...<br>
+<br>
+Libreranos<br>
+<br>
+V: ¡Oh, Preciosísima Sangre de Jesucristo, Sangre de Salvación!<br>
+R: ¡Sálvanos a nosotros y al mundo entero!<br>
+ Océano de la Sangre de Jesucristo.<br>
+ Sangre de Jesucristo, llena de Santi-dad y Compasión.<br>
+ Preciosa Sangre de Jesucristo, nues-tra Fuerza y Poder.<br>
+ Preciosa Sangre de Jesucristo, Alian-za Eterna.<br>
+ Preciosa Sangre de Jesucristo, Fun-damento de la Fe cristiana.<br>
+ Preciosa Sangre de Jesucristo, Arma-dura de Dios.<br>
+ Preciosa Sangre de Jesucristo, Divina Caridad.<br>
+ Preciosa Sangre de Jesucristo, Flage-lo de los demonios.<br>
+ Preciosa Sangre de Jesucristo, Ayuda de los cautivos.<br>
+ Preciosa Sangre de Jesucristo, Vino Sagrado.<br>
+ Preciosa Sangre de Jesucristo, Poder de los cristianos.<br>
+ Preciosa Sangre de Jesucristo, De-fensora de la Muralla Católica.<br>
+ Preciosa Sangre de Jesucristo, Ver-dadera Fe de los cristianos.<br>
+<br>
+Salvanos<br>
+<br>
+╬╬ Preciosa Sangre de Jesucristo, San-gre Sanadora.<br>
+╬╬ Preciosa Sangre de Jesucristo, San-gre de Unción.<br>
+╬╬ Preciosa Sangre de Jesucristo, Forta-leza de los hijos de Dios.<br>
+╬╬ Preciosa Sangre de Jesucristo, Capi-tana de los guerreros cristianos.<br>
+╬╬ Preciosa Sangre de Jesucristo, San-gre de Resurrección.<br>
+╬╬ Preciosa Sangre de Jesucristo, Bebida de los Ángeles del Cielo.<br>
+╬╬ Preciosa Sangre de Jesucristo, Conso-lación de Dios Padre.<br>
+╬╬ Preciosa Sangre de Jesucristo, Poder del Espíritu Santo.<br>
+╬╬ Preciosa Sangre de Jesucristo, Cir-cuncisión de los gentiles.<br>
+╬╬ Preciosa Sangre de Jesucristo, Paz del mundo.<br>
+╬╬ Preciosa Sangre de Jesucristo, Luz del Cielo y de la Tierra.<br>
+╬╬ Preciosa Sangre de Jesucristo, Arco Iris del Cielo.<br>
+╬╬ Preciosa Sangre de Jesucristo, Espe-ranza de los niños inocentes.<br>
+╬╬ Preciosa Sangre de Jesucristo, Pala-bra de Dios en nuestros corazones.<br>
+╬╬ Preciosa Sangre de Jesucristo, Arma Celestial.<br>
+╬╬ Preciosa Sangre de Jesucristo, Divina Sabiduría.<br>
+╬╬ Preciosa Sangre de Jesucristo, Funda-mento del mundo.<br>
+╬╬ Preciosa Sangre de Jesucristo, Mise-ricordia de Dios Padre.<br>
+<br>
+ ¡Oh, Preciosísima Sangre de Jesucristo!<br>
+¡Lava los pecados del mundo!<br>
+ ¡Oh, Preciosísima Sangre de Jesucristo!<br>
+¡Purifica al mundo!<br>
+ ¡Oh, Preciosísima Sangre de Jesucristo!<br>
+¡Enséñanos cómo consolar a Jesús!<br>
+<br>
+Oración:<br>
+¡Oh, Sangre Preciosa, Salvación nuestra! Cree-mos, esperamos y confiamos en Ti. Libera a todos los que están en las manos de los espíritus infernales, Te suplicamos. Protege a los moribundos de las obras de los espíritus malignos y acógelos en la Gloria eterna. Ten Misericordia del mundo entero, y fortalécenos para adorar y consolar al Sagrado Corazón de Jesús. Te adoramos, ¡oh, Preciosa Sangre de Misericordia! Amén.<br>
+<br>
+V: ¡Oh, Preciosísima Sangre de Jesucristo!<br>
+R: ¡Sana las Heridas del Sacratísimo Corazón de Jesús! (TRES VECES).]<br>
+            </p>
+        </div>
+
+
+
+        <div class="oracion-box">
+            <h3 style="font-style: normal; color: var(--color-primario); margin-bottom: 1rem;">[CONSAGRACIÓN A LA PRECIOSÍSIMA SANGRE
+DE JESUCRISTO]</h3>
+            <p>
+                Consciente de mi nada y de Tu Sublimidad, Misericordioso Salvador, me postro a Tus Pies, y Te agradezco por la Gracia que has derramado hacia mí, ingrata criatura; y especialmente Te agradezco por haberme liberado, mediante Tu Sangre Preciosa, del poder destructor de Satanás. En presencia de mi querida Madre, María, de mi Ángel Custodio, de mis Santos Patronos, y de toda la Corte Celestial, me Consagro voluntariamente con corazón sincero, ¡oh, queridísimo Jesús!, a Tu Preciosa Sangre, por la cual has redimido al mundo del pecado, de la muerte y del infierno.<br>
+            
+<br>                Te prometo, con la ayuda de Tu Gracia, y con mi mayor empeño, promover y propagar la Devoción a Tu Preciosísima Sangre, Precio de nuestra Redención, a fin de que Tu Sangre Adorable sea honrada y glorificada por todos. De esta manera, deseo reparar mi deslealtad hacia Tu Preciosa Sangre de Amor, y compensarte por las muchas profanaciones que los hombres cometen en contra del Admirable Precio de su Salvación.<br>
+<br>¡Oh! Si mis propios pecados, mi frialdad y todos los actos irrespetuosos que he cometido contra Ti, ¡oh, Santa y Preciosa Sangre!, pudieran ser borrados. He aquí, querido Jesús, que Te ofrezco el Amor, el Honor y la Adoración que Tu Santísima Madre, Tus fieles Discípulos y todos los Santos han ofrecido a Tu Sangre Preciosa. Te pido que olvides mi falta de fe y frialdad en el pasado, y que perdones a todos los que Te han ofendido.<br>
+<br>¡Oh, Divino Salvador! Rocíame a mí, y a todos los hombres, con Tu Preciosa Sangre, a fin de que Te amemos, ¡oh, Amor Crucificado!, de ahora en adelante, con todo nuestro corazón, y que dignamente honremos el Precio de nuestra Salvación. Amén.<br>
+            </p>
+        </div>
+
+
+
+        <div class="oracion-box">
+            <h3 style="font-style: normal; color: var(--color-primario); margin-bottom: 1rem;">[PLEGARIAS DE CONSOLACIÓN A JESUCRISTO AGONIZANTE]</h3>
+            <p>
+               1ª ORACIÓN <br>
+               <br>
+Padre Eterno, cuando ibas a enviar al mundo a Tu Hijo Unigénito, nuestro Señor Jesucristo, con el propósito de salvarnos y establecer un nuevo Paraíso, a través de la Preciosísima Sangre, movido por el Amor dijiste: “¿A quién enviaré, quién irá a redimir a Mi Pueblo?” La Corte Celestial permaneció en silencio hasta que Tu Hijo respondió: “Aquí estoy, envíame a Mí, Padre.”<br>
+Honor y adoración sean dadas a Ti, ¡oh, Amor Divino! Alabanza y reverencia a Tu Nombre, ¡oh, Adorable Jesucristo! Recibe consuelo, ¡oh, Agonizante Jesucristo! Pero la recompensa que recibiste de Tu pueblo por Tu gran generosidad, fue el pecado. Ellos renegaron y blasfemaron día y noche contra Tu Santo Nombre. Se enfrentaron a Ti, y desobedecieron Tus Mandamientos.<br>
+Padre, recibe consuelo a través de las voces de Tus Coros Celestiales. Que la voz de Tus DOMINA-CIONES Te consuele. Amén.<br>
+Padre Nuestro, Ave María y Gloria.<br>
+<br>
+Jaculatorias<br>
+¡Agonizante Jesucristo,
+soporta todos estos sufrimientos!<br>
+¡Agonizante Jesucristo, Te amamos!<br>
+¡Agonizante Corazón de Jesucristo,
+venga a nosotros Tu Reino!<br>
+<br>
+Himno<br>
+Que seas consolado, ¡oh, Jesucristo, nuestro Señor! Oramos para que Tu Preciosa Sangre
+no haya sido vertida en vano por nosotros.<br>
+<br>
+2ª ORACIÓN<br>
+Padre Eterno, Tú preparaste un Tabernáculo Santo para Tu Hijo Jesucristo: El Vientre de la Santísima Virgen María. ¡Bendito sea el Vientre que albergó al Único Hijo de Dios!<br>
+Padre, Tu Hijo Unigénito nació en Belén y fue recostado en un pesebre, porque no había sitio para Él, ni para sus padres en la posada. Esto fue así, para que el mundo buscara primero el Reino de Dios y no el bienestar y las cosas perecederas de este mundo. Y demuestra que Tu propio pueblo no estaba preparado para recibir a su Rey, Redentor y Creador. No había sitio para el Rey de Cielos y Tierra en su propia tierra.<br>
+Señor, Tú viniste a los Tuyos y ellos no Te reconocieron como Rey. Viniste a Tu tierra y ellos no se dieron cuenta. Cuando supieron de Ti proyectaron Tu Muerte. Por medio de ese plan, mataron a muchos inocentes. Un grito desgarrador y lamentos se escucharon en tu propia patria, como bienvenida al Rey. Las mujeres rehusaron ser consoladas por la muerte de sus hijos.<br>
+Jesús, Tú soportaste todas estas cosas por el Amor que le tienes a Tu pueblo. Pero ellos continuaron pecando y cometiendo toda clase de maldades contra Ti y Tu Padre Celestial. En vez de tenerte como Rey, Te rechazaron como a enemigo. En vez de Redentor, fuiste calumniado por el pueblo a quien salvaste.<br>
+¿Quién, recordando Tu Misericordia y Bondad hacia Tu pueblo, Te podrá consolar? Que seas por siempre consolado y confortado, amado Jesucristo. Que los Coros celestiales de ÁNGELES y ARCÁN-GELES Te alaben y consuelen. Amén.<br>
+Padre Nuestro, Ave María y Gloria.<br>
+<br>
+Jaculatorias<br>
+¡Agonizante Jesucristo,
+soporta todos estos sufrimientos!<br>
+¡Agonizante Jesucristo, Te amamos!<br>
+¡Agonizante Corazón de Jesucristo,
+venga a nosotros Tu Reino!<br>
+<br>
+Himno<br>
+Calma el ardor de Tu Ira, ¡oh, Señor!<br>
+Nos arrepentimos de haber pecado contra Ti,
+no volveremos a pecar.<br>
+<br>
+3ª ORACIÓN<br>
+¡Oh, amado Jesucristo, que viniste al mundo para redimir a Tu pueblo del pecado! ¡Oh, Pastor Bueno, que fuiste tratado con tanto desprecio y maldad por Tu rebaño! Al venir, advertiste cómo Tu pueblo pro-fanaba el Santuario de Tu Padre. Tu Furor los echó fuera del Santo Templo. Pero hoy los hombres se han vuelto más obscenos y deshonran Tu Presencia en el Tabernáculo.<br>
+Te consolamos por los pecados que los hombres cometen contra Ti, Presente en el Santo Tabernáculo; por la frialdad y negligencia que muestran en Tu Presencia... por aquellos que Te reciben indignamente, y por todos los actos irreverentes que cometen contra Ti. Perdón, perdón, amado Jesucristo. Aunque los hombres Te siguen crucificando una y otra vez, por Tu Misericordia, soporta todos estos insultos de las criaturas que tanto amas.<br>
+¡Oh, Misericordioso Jesucristo! Que seas por siempre consolado, y que tengas piedad de Tu pueblo. Te pedimos, que la voz de las VIRTUDES Celestiales Te consuele por siempre. Amén.<br>
+Padre Nuestro, Ave María y Gloria.<br>
+<br>
+Jaculatorias<br>
+¡Agonizante Jesucristo,
+soporta todos estos sufrimientos!<br>
+¡Agonizante Jesucristo, Te amamos!<br>
+¡Agonizante Corazón de Jesucristo,
+venga a nosotros Tu Reino!<br>
+Himno<br>
+Agonizante Corazón de Jesucristo
+que has sufrido y expiado por nosotros,
+que se haga la Voluntad del Padre en la Tierra.<br>
+<br>
+4ª ORACIÓN<br>
+¡Oh, Misericordioso y Amante Jesucristo! Tú sufriste tan dolorosamente en el Huerto de Get-semaní, que llegaste a exclamar: “Mi alma está triste hasta el punto de morir.” (Mc. 14, 34). Consolamos Tu Sagrado Corazón que soporta tanto dolor. Tú sufriste la Flagelación, atado a la columna y la Coronación de Espinas, con el fin de que fuésemos reconciliados con Dios. No obstante, muchas almas inocentes son abortadas diariamente, y su llanto hiere Tu Sagrado Corazón. Te rogamos, perdones todas las ofensas que recibes de los hombres.<br>
+Que la voz de los QUERUBINES y SERAFINES Celestiales Te consuele. Y que la obra de evangeli-zación de este mundo Te conforte. Amén.<br>
+Padre Nuestro, Ave María y Gloria.<br>
+Jaculatorias<br>
+¡Agonizante Jesucristo,<br>
+soporta todos estos sufrimientos!<br>
+¡Agonizante Jesucristo, Te amamos!<br>
+¡Agonizante Corazón de Jesucristo,
+venga a nosotros Tu Reino!<br>
+Himno<br>
+Jesús, Presente en la Sagrada Eucaristía,
+Te pedimos perdón por todos los pecados
+cometidos contra Ti.<br>
+<br>
+5ª ORACIÓN<br>
+¡Oh, Jesús Bondadoso y Misericordioso! Que Te ofreciste a Ti Mismo como Cordero del Sacrificio, para la salvación de la humanidad, Te consolamos.<br>
+¡Oh, Buen Dios! Tú Te entregaste humildemente a las autoridades judías, que Te arrastraron sin mise-ricordia, como si fueras un criminal, para ser juzgado por los hombres. Te consolamos, ¡oh, Agonizante Jesucristo!, por todos los insultos que recibiste en los tribunales del mundo. Te consolamos por todos los crueles Tormentos que sufriste de parte de Tu pueblo. Que por siempre seas adorado. Amén.<br>
+<br>
+V: Adoramos las Llagas de Tu Sagrado Cuerpo:<br>
+R: Seas por siempre consolado, ¡oh, Sacratísimo Corazón!, que soportas todos estos Sufri-mientos.<br>
+V: Adoramos Tu Sagrada Cabeza que soporta la vergonzosa Corona de Espinas:<br>
+R: Te consolamos, ¡oh, Sacratísimo Corazón!, que soportas todos estos Sufrimientos.<br>
+V: Adoramos los dos Corazones de Amor que se encontraron en el Camino al Calvario:<br>
+R: Sean por siempre consolados, ¡oh, Corazones de la Madre y del Hijo. Sean por siempre con-solados por toda la angustia y dolor sufridos en el Camino al Calvario.<br>
+V: Adoramos Tu Preciosísima Sangre vertida en las calles de Jerusalén:<br>
+R: Recibe consuelo, Señor, porque Tu Sangre sirvió como reparación.<br>
+V: En el Calvario, el Creador de Cielos y Tierra, quedó desnudo a la vista de todos. Te adora-mos, Agonizante Jesucristo, que soportas esta vergüenza para la remisión de los pecados del mundo:<br>
+R: Gloria, honor y adoración a Ti, que humilde-mente aceptaste la Cruz de mi salvación. Cuando estabas tendido en la Cruz, los soldados cruelmente estiraron Tus Miembros y clavaron Tus Manos y Pies. Honor y adoración a Tus Sa-gradas Llagas y a Tu Preciosísima Sangre. Te rogamos, soporta todos los grandes Sufri-mientos y Dolores que padeciste en la Cruz.<br>
+V: Adoramos Tu Santa Muerte, Inmaculado Cor-dero de Dios:<br>
+R: Reina por siempre, ¡oh, Preciosísima Sangre y Agua de Tu Sagrado Costado! Agonizante Jesu-cristo, venga a nosotros Tu Reino. Amén.<br>
+Padre Nuestro, Ave María y Gloria.<br>
+<br>
+
+Jaculatorias<br>
+¡Agonizante Jesucristo,
+soporta todos estos sufrimientos!<br>
+¡Agonizante Jesucristo, Te amamos!<br>
+¡Agonizante Corazón de Jesucristo,
+venga a nosotros Tu Reino!<br>
+Himno<br>
+Jesús Crucificado,
+las Gotas de Sangre que vertiste,
+fueron todas contadas.<br>
+V: Agonizante Jesucristo, Hijo Único de Dios, Redentor y Creador del mundo, perdónanos y ten Misericordia del mundo.
+R: Agonizante Corazón de Jesucristo, recibe consuelo. Amén.<br>
+<br>
+"Hijos... les digo, no hay nada valioso en esos sitios de placer y gozo. No hay nada valioso en la vida fácil. Todos los tesoros más preciosos, quiero decir, los tesoros del Cielo, están escondidos en la vida llena de espinas. Miren, Yo escogí el Camino del Calvario, camino de Sufrimiento, camino San-griento, lleno de Dolor y Agonía, por la salvación de ustedes. No pude encontrar otro camino de salvación que el Camino Doloroso. Hijos, no recha-cen el Camino del Calvario. Aunque es amargo, el final está lleno de felicidad". (Jesucristo, 12 de Septiembre, 2001, durante un retiro de reparación de cinco días en el mes de Septiembre).<br>
+            </p>
+        </div>
+
+        <div class="oracion-box">
+            <h3 style="font-style: normal; color: var(--color-primario); margin-bottom: 1rem;">[ORACIONES DE ADORACIÓN A LA PRECIOSÍSIMA SANGRE DE JESUCRISTO]</h3>
+            <p>
+               <br>
+              
+Oración Inicial<br>
+<br>
+Todopoderoso y Eterno Padre, la magnitud de Tu Amor por nosotros, se refleja por entero en el hecho de haber entregado a Tu Hijo Unigénito a la humanidad. Él no sólo es igual a Ti, sino que es Uno Contigo. Estamos en deuda, Señor.<br>
+Obviamente no podemos pagarte, pero Te pedi-mos Tu Gracia, y deseamos mostrarte nuestro amor en esta adoración. Te damos gracias por Tu gran Bondad, y Te pedimos nos ayudes a demostrarte nuestro amor y gratitud, cambiando nuestra vida.<br>
+Que San Miguel Arcángel con todos los Coros de Ángeles y Santos se unan a nosotros, y nos acerquen más Ti durante esta adoración. Te lo pedimos por medio de Jesucristo, nuestro Señor. Amén.<br>
+<br>
+Jaculatorias<br>
+¡Adoración a la Preciosa Sangre de Jesús!<br>
+¡Te adoramos, Preciosa Sangre de Jesucristo!<br>
+<br>
+1ª ORACIÓN<br>
+Amado Jesucristo, Cuya Misericordia es infinita, adoramos Tu Corazón Agonizante que soporta grandes Sufrimientos por la salvación de los hombres. ¡Divino Cordero de Dios, Hijo de Dios e Hijo de la Virgen María, Dios y Hombre Verdadero! Tú sufriste terriblemente por amor a la humanidad, y con gran temor y angustia sudaste Sangre en el Huerto de Getsemaní.<br>
+Adoramos Tu Preciosísima Sangre y el Dolor de Tu Agonizante Corazón. Te pedimos por Tu Santa Iglesia, para que concedas al Papa, los Cardenales, Obispos, Sacerdotes y laicos, que están bajo la influencia de Tu Preciosísima Sangre: protección, paz y amor. Que a través de la intercesión de San Miguel Arcángel, y de todos los ARCÁNGELES del Cielo, podamos vencer al Dragón Rojo. Amén.<br>
+Padre Nuestro, Ave María y Gloria.<br>
+<br>
+Himno<br>
+Jesús, Presente en la Eucaristía,
+que venga el tiempo por el cual has orado,
+cuando seamos uno en Ti.
+(Inclinando la cabeza hasta el piso)<br>
+<br>
+¡Qué la Preciosísima Sangre que brota de la Sagrada Cabeza de nuestro Señor Jesucristo, Tem-plo de la Divina Sabiduría, Tabernáculo del Divino Conocimiento, y Luz del Cielo y de la Tierra, nos cubra ahora y por siempre! Amén.<br>
+V: ¡Oh, Preciosísima Sangre de Jesucristo!<br>
+R: ¡Adoración y alabanza a Ti, por siempre! Amén.<br>
+<br>
+2ª ORACIÓN<br>
+Amado Jesucristo, Cuya Misericordia es infinita, adoramos Tu Corazón Agonizante que soporta grandes Sufrimientos por la salvación de los hombres. ¡Manso Cordero de Dios, Hijo de Dios e Hijo de la Virgen María, Dios y Hombre Verdadero! Tú permitiste que Tu Sagrado Cuerpo fuera atado a la columna y flagelado, para liberarnos del pecado y traer la salvación a la humanidad.<br>
+Adoramos la Preciosísima Sangre que brotó de las numerosas Heridas de Tu Sagrado Cuerpo. Oramos por la conversión de los pecadores del mundo entero. Permite que una Gota de Tu Sangre caiga sobre sus corazones para que, a través de la intercesión de los QUERUBINES y SERAFINES, y de todos los Ángeles del Cielo, la humanidad entera se vuelva a Ti. Amén.<br>
+Padre Nuestro, Ave María y Gloria.<br>
+<br>
+Himno<br>
+Agonizante Corazón de Jesús,<br>
+Te adoramos y Te alabamos.<br>
+A Ti todo el honor y la gloria.<br>
+(Inclinando la cabeza hasta el piso)<br>
+¡Qué la Preciosísima Sangre que brota de la Sagrada Cabeza de nuestro Señor Jesucristo, Tem-plo de la Divina Sabiduría, Tabernáculo del Divino Conocimiento, y Luz del Cielo y de la Tierra, nos cubra ahora y por siempre! Amén.<br>
+V: ¡Oh, Preciosísima Sangre de Jesucristo!<br>
+R: ¡Adoración y alabanza a Ti, por siempre! Amén.<br>
+<br>
+3ª ORACIÓN<br>
+4 En el Rosario se reza: “Que la Preciosa Sangre que brota…” Sin embargo, en las plegarias de adoración se dice: “Que la Preciosísima Sangre que brota…” Esto es lo que el vidente vio y grabó. En el Rosario una incli-nación de cabeza es suficiente, pero en la adoración la frente toca el suelo, si el devoto puede convenien-temente hacerlo.<br>
+Amado Jesucristo, Cuya Misericordia es infinita, adoramos Tu Corazón Agonizante que soporta grandes Sufrimientos por la salvación de los hombres. ¡Humilde Cordero de Dios, Hijo de Dios e Hijo de la Virgen María, Dios y Hombre Verdadero! Tu Sagrada Cabeza fue Coronada de Espinas. El Templo de la Divina Sabiduría fue golpeado con varillas de hierro por temerarios pecadores, y lo permitiste para traer paz al mundo y hacer posible un nuevo Jardín del Edén.<br>
+Adoramos la Preciosísima Sangre que brota de Tu Sagrada Cabeza. Te imploramos por la liberación de las Almas del Purgatorio, y por la protección de las almas de los moribundos. Derrama Tu Preciosa Sangre para ahuyentar a todos Tus enemigos, a través de la intercesión de los TRONOS y POTESTADES del Cielo, y de todas sus huestes. Amén.<br>
+Padre Nuestro, Ave María y Gloria.<br>
+<br>
+Himno<br>
+Jesús, Presente en la Santa Eucaristía,<br>
+Te adoramos y alabamos Tu Nombre,<br>
+y confiamos que nos darás la paz.<br>
+(Inclinando la cabeza hasta el piso)<br>
+¡Qué la Preciosísima Sangre que brota de la Sagrada Cabeza de nuestro Señor Jesucristo, Tem-plo de la Divina Sabiduría, Tabernáculo del Divino Conocimiento, y Luz del Cielo y de la Tierra, nos cubra ahora y por siempre! Amén.<br>
+V: ¡Oh, Preciosísima Sangre de Jesucristo!<br>
+R: ¡Adoración y alabanza a Ti, por siempre! Amén.<br>
+<br>
+4ª ORACIÓN<br>
+Amado Jesucristo, Cuya Misericordia es infinita, adoramos Tu Corazón Agonizante que soporta grandes Sufrimientos por la salvación de los hombres. ¡Inmaculado Cordero de Dios, Hijo de Dios e Hijo de la Virgen María, Dios y Hombre Verdadero! Humilde-mente recibiste la Cruz de Salvación y caminaste hacia el Calvario. Vertiste Tu Preciosa Sangre por las calles de Jerusalén.<br>
+Adoramos Tu Preciosísima Sangre derramada. Te pedimos por la liberación de los cautivos, y por el regreso de los no católicos a la Una, Santa, Católica y Apostólica Iglesia, fundada por Ti. Rocía Tu Precio-sísima Sangre para que, por la intercesión de las DOMINACIONES y de todos los Ángeles del Cielo, los prisioneros sean liberados, y las ovejas perdidas regresen a un solo rebaño. Amén.<br>
+Padre Nuestro, Ave María y Gloria.<br>
+<br>
+Himno<br>
+Agonizante Corazón de Jesucristo,<br>
+a Ti el honor y la alabanza.<br>
+Haz que todos los corazones se vuelvan a Ti.<br>
+(Inclinando la cabeza hasta el piso)<br>
+¡Qué la Preciosísima Sangre que brota de la Sagrada Cabeza de nuestro Señor Jesucristo, Tem-plo de la Divina Sabiduría, Tabernáculo del Divino Conocimiento, y Luz del Cielo y de la Tierra, nos cubra ahora y por siempre! Amén.<br>
+V: ¡Oh, Preciosísima Sangre de Jesucristo!<br>
+R: ¡Adoración y alabanza a Ti, por siempre! Amén.<br>
+<br>
+5ª ORACIÓN<br>
+Amado Jesucristo, Cuya Misericordia es infinita, adoramos Tu Corazón Agonizante, que soporta grandes Sufrimientos por la salvación de los hombres. ¡Misericordioso Cordero de Dios, Hijo de Dios e Hijo de la Virgen María, Dios y Hombre Verdadero! Obedientemente aceptaste la Cruz de la Salvación del mundo. Humildemente extendiste Tu Cuerpo sobre la Cruz, mientras los soldados Te sujetaban y Te clavaban en ella.<br>
+Adoramos la Preciosísima Sangre que brota de Tus Manos y Pies traspasados. Te suplicamos protejas a todos los Santos, que viven en el mundo entero, de las acciones del anticristo. Derrama Tu Preciosa Sangre sobre ellos, para que por la intercesión de las VIRTUDES y de todos los Ángeles, alcancen el Cielo después de su lucha. Amén.<br>
+Padre Nuestro, Ave María y Gloria.<br>
+<br>
+Himno<br>
+Cantemos Contigo, Virgen Madre,<br>
+y amemos Contigo a Tu Hijo, nuestro Señor Jesucristo, que murió por nosotros.<br>
+(Inclinando la cabeza hasta el piso)<br>
+¡Qué la Preciosísima Sangre que brota de la Sagrada Cabeza de nuestro Señor Jesucristo, Tem-plo de la Divina Sabiduría, Tabernáculo del Divino Conocimiento, y Luz del Cielo y de la Tierra, nos cubra ahora y por siempre! Amén.<br>
+V: ¡Oh, Preciosísima Sangre de Jesucristo!<br>
+R: ¡Adoración y alabanza a Ti, por siempre! Amén.<br>
+<br>
+6ª ORACIÓN
+Amado Jesucristo, Cuya Misericordia es infinita, adoramos Tu Corazón Agonizante que soporta grandes Sufrimientos por la salvación de los hombres. ¡Cordero del Sacrificio, Hijo de Dios e Hijo de la Virgen María, Dios y Hombre Verdadero! Los malvados del mundo atravesaron Tu Sagrado Costado; Sangre y Agua brotaron, salvando al mundo del pecado.<br>
+Te adoramos, ¡oh, Preciosa Sangre y Agua! Te imploramos que salves las vidas de cada inocente niño no nacido, y que Bautices,  5 en el Nombre del Padre, y del Hijo, y del Espíritu Santo, con el Agua de Tu Sagrado Costado, a todos los bebés que han sido abortados. Que todos ellos, a través de la intercesión de los PRINCIPADOS y de todos los Ángeles del Cielo, alcancen la mansión eterna. Amén.<br>
+Padre Nuestro, Ave María y Gloria.<br>
+<br>
+Himno<br>
+Agonizante Corazón de Jesucristo,<br>
+Te adoramos, Te damos gracias,<br>
+y Te alabamos por siempre.<br>
+(Inclinando la cabeza hasta el piso)<br>
+¡Qué la Preciosísima Sangre que brota de la Sagrada Cabeza de nuestro Señor Jesucristo, Tem-plo de la Divina Sabiduría, Tabernáculo del Divino Conocimiento, y Luz del Cielo y de la Tierra, nos cubra ahora y por siempre! Amén.<br>
+V: ¡Oh, Preciosísima Sangre de Jesucristo!<br>
+R: ¡Adoración y alabanza a Ti, por siempre! Amén.<br>
+<br>
+7ª ORACIÓN<br>
+Amado Jesucristo, Cuya Misericordia es infinita, ¿cómo podremos expresar nuestro amor por Ti? Tú hiciste de Tu Preciosísima Sangre la Bebida de los Ángeles del Cielo.<br>
+Te alabamos, ¡oh, Preciosísima Sangre! Te ado-ramos, ¡oh, Preciosísima Sangre! Que toda criatura adore Tu Preciosísima Sangre. Amén.<br>
+Padre Nuestro, Ave María y Gloria.<br>
+5 Donde quiera que se viere alguna cruz como esa, se ha de bendecir con el crucifijo o una cruz.<br>
+<br>
+Himno<br>
+Gloria y gratitud al Padre,<br>
+honor y alabanza a Su Hijo Jesucristo<br>
+y a la Espíritu Santo, por los siglos infinitos.<br>
+Amén.<br>
+(Inclinando la cabeza hasta el piso)<br>
+¡Qué la Preciosísima Sangre que brota de la Sagrada Cabeza de nuestro Señor Jesucristo, Tem-plo de la Divina Sabiduría, Tabernáculo del Divino Conocimiento, y Luz del Cielo y de la Tierra, nos cubra ahora y por siempre! Amén.<br>
+V: ¡Te adoramos, oh, Preciosísima Sangre de Je-sucristo!<br>
+R: ¡Sangre de salvación!<br>
+V: ¡Te adoramos, oh, Preciosísima Sangre de Je-sucristo!<br>
+R: ¡Nueva y Eterna Alianza!<br>
+V: ¡Te adoramos, oh, Preciosísima Sangre de Je-sucristo!<br>
+R: ¡Nuestra Arma Celestial!<br>
+V: ¡Te adoramos, oh, Preciosísima Sangre de Je-sucristo!<br>
+R: ¡Bautizo de los niños inocentes!<br>
+V: ¡Te adoramos, oh, Preciosísima Sangre de Je-sucristo!<br>
+R: Consuelo de Dios Padre. Amén.<br>
+Ustedes Están Llamados a Venir<br>
+<br>
+"Aunque sea la hora de la gran confusión, la hora del desamparo, los llamo: Vengan a Mí. Aunque sean días dolorosos, Yo los llamo para que vengan a Mí. Hijos, oren para que puedan venir. Tengan todo preparado antes de que vengan esos días. La hora está próxima." (Jesucristo, 7 de Agosto, 2000).<br>
+            </p>
+        </div>
+
+        <div class="oracion-box">
+            <h3 style="font-style: normal; color: var(--color-primario); margin-bottom: 1rem;">[ORACIONES DE REPARACIÓN
+A JESUCRISTO AGONIZANTE<br>
+LLAMADOS ANGUSTIOSOS]</h3>
+            <p>
+              
+Oración Inicial<br>
+Señor Jesucristo, a través de la historia, Tú nos conduces de regreso al Padre Todopoderoso. Te damos gracias y apreciamos Tu Amor. Recordamos con dolor en el corazón nuestra debilidad, nuestros pecados, y todo Tu Sufrimiento en esta noble tarea.<br>
+¿Cómo aminorar Tu Sufrimiento? Ayúdanos a lograrlo, Te lo pedimos. Haremos lo que sea necesario, si Tú así lo quieres. Muéstranos Tu Amor, si esa es Tu Voluntad. Hacemos esta oración en el Nombre de nuestro Señor Jesucristo, que Vive y Reina con el Padre, en Unidad del Espíritu Santo, Un solo Dios, por los siglos de los siglos. Amén.<br>
+<br>
+ORACIÓN DE REPARACIÓN<br>
+Padre Eterno, yo Te ofrezco todas las Heridas de Tu Amadísimo Hijo Jesucristo, los Dolores y Agonías de Su Sacratísimo Corazón, y la Preciosísima Sangre que brotó de todas Sus Heridas, en repa-ración por mis pecados, y los pecados del mundo entero. (TRES VECES). Amén.<br>
+<br>
+El Credo<br>
+Creo en un solo Dios, / Padre Todopoderoso, / Creador del Cielo y de la Tierra. / Creo en Jesucristo, Su único Hijo, nuestro Señor, / que fue concebido por obra y gracia del Espíritu Santo, / nació de Santa María Virgen, / padeció bajo el poder de Poncio Pilato, / fue crucificado, muerto y sepultado, / descendió a los infiernos / y al tercer día, resucitó de entre los muertos; / subió a los Cielos / y está sentado a la derecha de Dios, Padre Todopoderoso. / Desde allí ha de venir a juzgar a los vivos y a los muertos. / Creo en el Espíritu Santo, / en la Santa Iglesia Católica, / en la Comunión de los Santos, / en el perdón de los pecados, / en la resurrección de la carne / y en la vida eterna. / Amén.<br>
+<br>
+PRIMER LLAMADO ANGUSTIOSO<br>
+“¿Dónde estás, hijo Mío? Tu Señor Te busca… ¡Ven a Mí!... ¡Ven, acércate más, y escucha Mi Angustioso llamado!<br>
+Hijo Mío… había una vez un Hombre que tenía muchas ovejas, las cuidaba y pastoreaba bien. Cuando tenían sed las conducía a un manantial de agua fresca, para que pudieran saciarse. No permitía que pasaran<br>
+hambre. Las llevaba a verdes praderas. Ellas comían, engordaban y se fortalecían. El Hombre cercó la tierra donde pastaban, para que ningún lobo entrara y dañara el rebaño.<br>
+Un día, las ovejas planearon una rebelión y, a la fuerza, escaparon del campo y se adentraron en el bosque. Allí, fueron capturadas por animales salvajes. Eran como esclavas sin esperanza. Sus cuerpos y sangre fueron utilizados para festivales y sacrificios a sus dioses. A pesar de todo esto, el Hombre no se olvidó de Su rebaño. Envió a Sus sirvientes, pero a todos los mataron. Por último, envió a Su Hijo, Quien al final ganó la batalla. El Hijo del Hombre condujo al rebaño, día y noche a través del desierto. En este caminar surgieron muchas dificultades, que no pudie-ron soportar. Se quejaron al Hijo del Hombre, profirieron toda clase de palabras crueles contra Él y, finalmente, Lo mataron.<br>
+Hijo, ¿qué piensas que hará el Padre del Hijo del Hombre, cuando se entere de la Muerte de Su Hijo? Hijo… ustedes son el rebaño, Mi Padre es el Dueño del rebaño, Quien envió muchos profetas a Su pueblo, cuando vivían en un desierto terrible.<br>
+Yo soy el Hijo, a Quien ustedes persiguieron y mataron. ¿Qué les he hecho? A pesar de todos los pecados de ustedes, Mi Padre aún los está llamando para que regresen a Él. Pero ustedes no prestan atención a Su Llamado.<br>
+¡REGRESA, OH, ISRAEL, PUEBLO MÍO! Hagan reparación por sus pecados, y por los pecados que el mundo entero comete contra Mi Padre, y contra Mi Sangre Preciosa. ¡YO SOY EL AGONIZANTE JESU-CRISTO!”<br>
+Oración (1)<br>
+Dios mío, Dios mío… Yo creo en Ti firmemente con todo mi corazón… Espero y confío sinceramente en Ti, y solamente a Ti adoraré por siempre. Con verdadero arrepentimiento y amor me postro a Tus Pies; Te pido perdón por aquellos que no creen y no quieren creer, por aquellos que no Te adoran y no quieren adorarte, y por aquellos que Te Crucificaron y Te siguen Crucificando diariamente. Querido Jesús, yo Te consolaré durante toda mi vida. Amén.<br>
+Acto de Contrición<br>
+¡Oh, mi Dios! Yo me arrepiento de todo corazón por haber pecado contra Ti, que Eres tan bueno. Con la ayuda de Tu Gracia, no pecaré nuevamente. Amén.<br>
+Padre Nuestro y Ave María. Gloria al Padre, y al hijo, y al Espíritu Santo (TRES VECES). Por infinitos siglos de los si-glos. Amén.<br>
+Señor nuestro, Jesucristo Agonizante, Tú su-friste y pagaste por nosotros… Que se haga la Voluntad del Padre en la Tierra. Aplaca el fuego de Tu Cólera, ¡oh, Señor!… Perdón, porque hemos pecado… No pecaremos nunca más.<br>
+V: ¡Jesús Sacramentado, perdónanos!<br>
+R: Te lo pedimos, ¡oh, Señor!<br>
+Oración de Reparación a la Santísima Trinidad<br>
+¡Oh, Santísima Trinidad, Padre, Hijo y Espíritu Santo! Yo Te ofrezco la Palabra hecha Carne, Jesucristo: Su Cuerpo cubierto de Heridas y Sangre, Su Agonía en el Huerto, Su Flagelación, Su Coronación de Espinas, el Repudio que sufrió, Su Condena, Su Crucifixión y Muerte, en unión con todos los sufrimientos de Tu Santa Iglesia y de la sangre de los mártires; en reparación por mis pecados, y los pecados del mundo entero. Amén.<br>
+Oración Agonizante<br>
+Jesús Agonizante, yo Te ofrezco mi corazón para unirlo a Tu Corazón Agonizante, y compartir Tu gran Dolor. Jesús, yo deseo permanecer en agonía Contigo, a fin de apresurar Tu Glorioso Reino de Paz. Amén.<br>
+<br>
+SEGUNDO LLAMADO ANGUSTIOSO<br>
+“Hijo Mío, acércate a Mí, escucha Mi Angustioso llamado. Por amor a Ti ofrezco Mi Cuerpo como Sacrificio Vivo, Pan de Vida para todos los hombres. Ofrezco Mi Sangre, Preciosa Bebida; Bebida de los Ángeles del Cielo, entregada por amor a los hombres.<br>
+Hijo Mío… permanezco por ti en el Sacramento del Amor… esperándote pacientemente en el Taber-náculo, donde estoy cautivo por ti. Tú, raras veces te acercas a Mí, porque no te acuerdas que Soy Prisionero tuyo. Hijo Mío, Mi Agonía es grande cuando veo la frialdad, la indiferencia y la negligencia con que te acercas a la Santa Trinidad, Cuya Presencia llena el Santuario Santo. Yo estoy aquí, hijo Mío… Yo estoy aquí en Plenitud. Teme la Presencia de Tu Dios. Acércate con respeto y reverencia. Hijo Mío… ¿sabes tú lo que sufro cuando entro en el santuario de tu corazón, a través de la Sagrada Comunión? Tus pecados Me amarran y Me flagelan sin misericordia. En tu corazón no hay nadie que me consuele. Luego de haberme mortificado insensiblemente, Me arrastras<br>
+fuera y cierras con llave la puerta de tu corazón, con desprecio. Esto es lo que Me haces con tu vida de pecado.<br>
+Yo Soy el Pan de la Vida para todos los hombres que Me reciben en estado de Gracia. Vengo a darles vida, no muerte. Aleja los vicios de tu corazón. Ábreme la puerta y haz de tu corazón un tabernáculo de consuelo para Mí. Hijo… que Yo viva en tu santuario de una Comunión a la otra. ¡Acógeme, hazme sentir bienvenido!<br>
+Hijo Mío… todos los que Me acogen, aceptan a Mi Padre, y al Espíritu Santo que Vive en Mí. Todos los que Me rechazan, niegan a la Santísima Trinidad. Hijo… aún cuando otros Me rechacen, haz de tu corazón un tabernáculo de consuelo para Mí. ¡YO SOY JESUCRISTO AGONIZANTE, LLAMÁNDOTE PARA QUE REGRESES!”<br>
+(Silencio)<br>
+Oración (1).<br>
+Acto de Contrición.<br>
+Oración de Reparación a la Santísima Trinidad.<br>
+Oración Agonizante.<br>
+<br>
+TERCER LLAMADO ANGUSTIOSO
+“Hijo Mío… Yo estoy en tu corazón, un Getsemaní solitario, donde estoy velando y nadie viene a velar Conmigo, ni siquiera por una hora. Tú prefieres ir tras la posesión de bienes terrenos, aún a riesgo de tu perdición, dejándome sufrir solo. El enemigo se apro-xima rápidamente… está ganando terreno, a fin de ganar muchas almas, mientras tú duermes. Hijo, ¿no puedes levantarte y velar Conmigo, siquiera una hora? Yo estoy en el santuario de tu alma, un Getsemaní solitario, esperando que vengas. Muchas almas, mu-chas almas van al infierno a causa de los pecados de la carne. Hijo, mira cómo tú arrastras muchas almas a la perdición, a través de tu forma de vestir. Yo Soy Aquél, a Quien tú expones desnudo públicamente. Hijo… consuélame. Hijo, ten misericordia de Mí. ¡Nunca debe un hombre imitar a una mujer! ¡Nunca debe una mujer imitar a un hombre! Sé tal como Yo te hice, hijo; sé tal como Yo te hice. Te digo, aléjate de esa moda mundana. Éste es el plan del enemigo: destruir el templo del Espíritu Santo, que es tu cuerpo. Vive una vida modesta.<br>
+Mi hijo amado, porque te amo y deseo que Me demuestres amor, te suplico Me ofrezcas todo tu ser; que lo guardes para Mí y solamente para Mí. Que él Me glorifique siempre, que Me consuele siempre. No hago este llamado al mundo, sino a ti, a quien amo. Ofrécemelo… ofrécelo para salvación. ¡YO SOY JE-SUCRISTO AGONIZANTE, LLAMÁNDOTE PARA QUE REGRESES!”<br>
+(Silencio)<br>
+Oración (1).<br>
+Acto de Contrición.<br>
+Oración de Reparación a la Santísima Trinidad.<br>
+Oración Agonizante.<br>
+<br>
+CUARTO LLAMADO ANGUSTIOSO<br>
+“Hijo Mío… ¿es así como traicionas a tu Señor y Salvador? Solamente por el dinero mundano y pe-recedero, escogiste traicionar a tu Señor y entre-garme a esos hombres crueles para que Me Cru-cificaran. Hijo, te estás convirtiendo en el Judas de estos últimos tiempos. ¡Cuán terrible será todo para aquellos que traicionan al Hijo del Hombre y Lo entregan a hombres pecadores para ser Crucificado! Mira cuan lamentablemente van a la eternidad a sufrir por siempre.<br>
+Aún entre los sacerdotes de Mi Corazón, hay muchos Judas que prefieren los bienes terrenales a cambio de su Señor, Quien está en Agonía. Esto Me causa mucho Dolor, hijo Mío, porque están haciendo de la Casa de Mi Padre un mercado. Mi Padre está sumamente molesto. Miren bien, cómo ustedes Me están sacando de Mi Santo Templo.<br>
+Hijo, ¿deseas la Presencia de tu Dios? Ofréceme tu vida. Yo Soy Aquél, a Quien ustedes están traicionando solamente por cosas terrenales. Hijo… ya que todas esas cosas por las que estás trabajando serán destruidas por el fuego… ¿por qué estás trabajando en vano?<br>
+Regresa a Mí, hijo Mío… ten misericordia de Quien vino a salvarte. Que Mis Sacerdotes regresen a Mí. ¡YO SOY JESUCRISTO AGONIZANTE, QUIEN LOS AMA, LLAMÁNDOLES PARA QUE REGRESEN!”<br>
+(Silencio)<br>
+Oración (1).<br>
+Acto de Contrición.<br>
+Oración de Reparación a la Santísima Trinidad.<br>
+Oración Agonizante.<br>
+<br>
+QUINTO LLAMADO ANGUSTIOSO<br>
+“Hijo Mío… ¿cuándo terminarán los tormentos de Mi Flagelación, causados por tus pecados y los del mundo? ¿Por qué Me siguen Flagelando, y al mismo tiempo Coronándome de Espinas, cuando dicen: „DÉJENME PECAR… YA IRÉ DESPUÉS A CONFE-SARME‟? Yo Soy el Agonizante Jesús, a Quien tú constantemente torturas.<br>
+
+Hijo… ¿ACASO TE DI EL SACRAMENTO DE LA PENITENCIA, PARA QUE TE CONVIRTIERAS EN UN POZO DE INIQUIDAD? Ése es el Sacramento de Mi Amor. Él abre el Océano de la Misericordia Divina: Mi Sangre y Agua Preciosas que brotaron para salvar y lavar tu infidelidad; para que vayas y no peques más.<br>
+Hijo, quítame la Corona de Espinas… ten mi-sericordia de Mí, no Me flageles más. Ama a tu Dios y Creador. No te hagas falsos dioses de ninguna cria-tura. Sólo a tu Dios temerás y adorarás. No pronuncies el Nombre de tu Dios en vano. Hijo… Re-cuerda guardar el día obligatorio, santo. Haz respetar Mi Nombre en este mundo corrupto. Haz todas estas cosas, para aminorar los Dolores de Mi Agonía. Ofrece todos tus desengaños, pruebas y persecu-ciones en reparación por tus pecados, y los del mundo entero. ¡YO SOY EL AGONIZANTE JESUCRISTO, LLAMÁNDOTE PARA QUE REGRESES!”<br>
+(Silencio)<br>
+Oración (1).<br>
+Acto de Contrición.<br>
+Oración de Reparación a la Santísima Trinidad.<br>
+Oración Agonizante.<br>
+<br>
+SEXTO LLAMADO ANGUSTIOSO<br>
+Hijo Mío… acércate a Mí y escucha Mi Angus-tioso llamado. Diariamente ando buscando quien Me consuele, y no encuentro a nadie. Mira Mi Rostro Agonizante, ¿dónde está la Verónica de estos tiempos? ¿Dónde está, para que Me limpie el Rostro y Me consuele? ¿Acaso se ha unido a la multitud gritando con ellos: „Crucifícalo, crucifícalo‟? Se han olvidado que Yo Soy su Mesías, que los sacó de Egipto, que los alimentó con el Maná Celestial, y los acogió bajos Sus Alas en seco y ardiente desierto.<br>
+Me has rechazado y ya no hay nadie que Me ayude. Hijo… así es como tú abandonas tu cruz, y te alejas del camino del Calvario, dejándome sufrir solo. En verdad te digo, hijo Mío… NO HAY OTRO CA-MINO QUE TE CONDUZCA A LA TIERRA PRO-METIDA, QUE EL CAMINO DE LA SANTA CRUZ. Carga con tu cruz y sígueme todos los días de tu vida. Ayúdame a cargar todas esas cruces que han sido rechazadas, que Mi pueblo ha abandonado para que Yo las lleve solo. HIJO… VIVE TU VIDA DE CONSA-GRACIÓN. Carga con tu cruz y sígueme. ¡YO SOY JESUCRISTO AGONIZANTE, QUE TE LLAMO PARA QUE REGRESES!”<br>
+(Silencio)<br>
+Oración (1).<br>
+Acto de Contrición.<br>
+Oración de Reparación a la Santísima Trinidad.<br>
+Oración Agonizante.<br>
+<br>
+SÉPTIMO LLAMADO ANGUSTIOSO<br>
+“Hijo Mío, mira cómo tus pecados Me han clavado en la Cruz. Estoy Sangrando por amor a ti. Estoy sediento de amor por este mundo necesitado. Ninguno de ustedes desea consolarme… más bien, Me ofrecen vinagre para calmar Mi sed.<br>
+Todos ustedes se mantienen alejados, se burlan y Me critican. Hijo Mío, mira cómo hablas falsedades de tu prójimo. En vez de orar por Mi Santa Iglesia, continúan criticándola. Yo Soy Jesucristo Agonizante, a Quien ustedes critican. La Iglesia es Mi Cuerpo, al que están Crucificando.<br>
+HIJO MÍO… PONTE DE PIE ANTE MI SANTA CRUZ Y OFRÉCEME, JUNTO CON MI MADRE, EL MUNDO ENTERO. Yo lo aceptaré y lo ofreceré a Mi Padre Celestial. Ellos serán Sus hijos y obedecerán Sus Mandamientos. La Ira del Padre Eterno se aplacará. Mis Santas Llagas serán sanadas. Entonces, Mi Reino vendrá sobre la Tierra.<br>
+Hijo… haz de crucificarte por Mí y Conmigo, en la Santa Cruz de la Salvación. Esto es lo que más necesito de ti, en reparación por tus pecados, y los pecados del mundo entero. Hijo, Yo no he pedido esto al mundo, sino a ti, porque te amo, y deseo que Me demuestres tu amor. Yo te prometo que atraeré, a través de ti, a todos los hombres y a ti mismo, hacia Mí. Acepta Mi Llamado Angustioso, ¡oh, amado hijo! Yo ofreceré todos tus sacrificios a Dios Padre, para que sean aceptables, en reparación por tus pecados y los del mundo entero.<br>
+Al final, el mundo entero vivirá en Mí, Conmigo y para Mí. Mi Sagrado Costado se abrirá para ser el Refugio de todos los hombres. Sacarán Agua Viva de la Fuente de la Vida que brota de Mi Sagrado Costado. Hijo, que se haga Mi Voluntad en la Tierra. Que se haga Mi Voluntad en ti. Sufre por Mí, y Conmigo. Muere por Mí, y vive en Mí. ¡YO SOY JESUCRISTO AGONIZANTE, TE AMO, YO LOS BENDIGO A TODOS!”<br>
+(Silencio)<br>
+Oración (1).<br>
+Acto de Contrición.<br>
+Oración de Reparación a la Santísima Trinidad.<br>
+Oración Agonizante.<br>
+(Inclinando la cabeza)<br>
+Gloria al Padre, y al hijo, y al Espíritu Santo (SIETE VECES). Por infinitos siglos de los siglos. Amén. <br>
+            </p>
+        </div>
+
+        <div class="oracion-box">
+            <h3 style="font-style: normal; color: var(--color-primario); margin-bottom: 1rem;">[ORACIÓN DE REPARACIÓN POR
+LA CORONA DE ESPINAS]</h3>
+            <p>
+              
+                
+Oración dada el 14 de Julio de 2000 a Bernabé Nwoye
+por Santa Cecilia (martirizada entre 180-230)
+<br>
+<br>
+Himno<br>
+Estoy solo, estoy abandonado.<br>
+Me han dejado puesta una Corona de Espinas<br>
+que penetra Mi Cabeza,<br>
+y Mi pueblo se ha ido.<br>
+Amados Míos, ¿dónde están?<br>
+Esta Corona de Espinas ha penetrado Mi Alma.<br>
+¡Retiren las Espinas, tengan Misericordia de Mí!<br>
+Por amor a ustedes,<br>
+Morí en la Cruz con la Corona de Espinas,<br>
+y nuevamente estoy Sufriendo con las Espinas.<br>
+¡Yo Soy el Agonizante Jesucristo!<br>
+<br>
+Oración<br>
+¡Mi Amado Jesucristo Agonizante, Hijo del Altí-simo! Me postro a Tus Pies en medio de mi nada. Recuerdo todas mis ofensas hacia Ti y Te ruego, Señor, que tengas Misericordia de mí. Mis pecados Te han mantenido en Agonía por estos miles de años. Te contemplo aún vivo, colgado en la Cruz, con esa terrible Corona de Espinas; la Sangre bañando Tu Rostro, y las espinas punzando Tu Santa Faz. Me arrepiento por ese tormento que te di: La Corona de Espinas. Deseo quitarte esa corona, y ofrecerte con amor una corona de oro.<br>
+(Besando la Corona y apretándola contra su corazón, Santa Cecilia oró así:)<br>
+V: Mi Jesús, yo laceré Tu Sagrada Cabeza con una Corona de Espinas.<br>
+R: Ten Misericordia de mí, y Perdona al mundo.<br>
+V: Mi Jesús, que Sufres místicamente el Dolor y la Agonía de mi terrible Corona de Espinas en Tu Sagrado Corazón.<br>
+R: Ten Misericordia de mí, y Perdona al mundo.<br>
+V: Mi Jesús, que sufres la ignominia de mi terrible Corona de Espinas.<br>
+R: Ten Misericordia de mí, y Perdona al mundo.<br>
+(Apretando la Corona de Espinas contra su ca-beza, Santa Cecilia besó los Pies de Jesucristo Ago-nizante en la Cruz y oró:)<br>
+Mi Agonizante Jesús, yo recuerdo cómo golpeaba Tu Sagrada Cabeza con una vara de hierro, para que penetraran aún más las espinas en Tu Cerebro. Tú sentías un dolor tan fuerte, como si fuese un rayo que estremeciera todo Tu Cuerpo Virginal. ¡Oh, cuánto Te ha hecho sufrir mi pecado!<br>
+Cuando medito en Tu terrible caminar hacia el Calvario, lloro amargamente, porque mi falsedad colo-có esa Corona de Espinas en Tu Sagrada Cabeza, sede de la Divina Sabiduría. Te veo cayéndote bajo el peso de la Cruz, por lo que las espinas penetraban más profundamente en Tu Cabeza.<br>
+Me veo arrastrándote y golpeándote la Cabeza con esa vara. ¡No hubiera querido ser yo, quien martirizó de esa manera a Mi Amado Salvador! Mi Jesús, Te he tratado cruelmente, perdóname. Per-dóname, y perdona a tu pueblo. Haré todo lo que pueda para quitarte esas Espinas, cambiando de vida de ahora en adelante.<br>
+Mis pecados mantuvieron la Corona de Espinas en Tu Cabeza hasta Tu Muerte, para que así no pudieras tener ni un poco de alivio en Tu Pasión. ¡Señor, ten Misericordia de mí! ¡Cristo, ten Compasión de mí, pecador (a)!<br>
+Contemplo Tu Sagrada Cabeza recostada sobre el regazo de Tu Madre Dolorosa, estando ya Muerto. Puedo ver las manos de Juan, el discípulo amado, de María Magdalena, y de Tu Madre Dolorosa despren-diendo con lágrimas de amor, la Corona de Espinas de Tu Sagrada Cabeza. Desearía ser uno de ellos, para retirar esa Corona y ofrecerte, a cambio, una corona de oro, como muestra de mi amor hacia Ti.<br>
+(Sosteniendo la Corona de Espinas y meditando en silencio, Santa Cecilia oró así:)<br>
+Señor Jesús, yo Te ofrezco todo mi ser, y Te prometo cargar con mi cruz tras de Ti, con alegría y amor, todos los días de mi vida. Recibe los méritos de mis sufrimientos y persecuciones, los cuales Te pro-meto aceptar con amor, en reparación por mis peca-dos, y los pecados del mundo entero. Queridísimo Je-<br>
+18
+sús Agonizante, con este humilde ofrecimiento, deseo eliminar la Corona de Espinas que Te coloqué, y obse-quiarte una de oro. Recibe con amor esta corona de oro que Te ofrezco. Amén.<br>
+<br>
+Oración Final<br>
+Padre Eterno, Te he ofendido gravemente al lacerar la Sagrada Cabeza de Tu Hijo Unigénito, a Quien tanto amas. Ten Misericordia de mí. Perdó-name, y perdona al mundo. (TRES VECES). Amén.<br>
+                
+            </p>
+        </div>
+
+        <div class="oracion-box">
+            <h3 style="font-style: normal; color: var(--color-primario); margin-bottom: 1rem;">[ORACIONES MÍSTICAS DE NUESTRO
+SEÑOR JESUCRISTO]</h3>
+            <p>
+              
+Son plegarias de intercesión „claves‟, para derrotar a todos los enemigos de la Santa Cruz (el Anticristo y sus fuerzas del Mal); para sostener nuestra fe, protegernos y liberarnos de maldiciones ancestrales. 6
+<br><br>
+ORACIÓN PARA VENCER A SATANÁS
+Y A SUS AGENTES<br>
+“No deben temer por los numerosos agentes del enemigo. Hijos, simplemente ofrezcan las Llagas, los Dolores, y la Sangre de Mi Mano izquierda por su caída; los verán desaparecer como cenizas”<br>
+<br>
+¡Todos ustedes: Gran número de emisarios del enemigo, causantes de la Muerte de nuestro Señor Jesucristo en la Cruz del Calvario, príncipe de las tinieblas y de la iniquidad, padre de los mentirosos! Yo me apoyo en la Santa Muerte de mi Señor Jesucristo, y ofrezco Sus Intensos Dolores, Sus Llagas Benditas, y la Preciosa Sangre de Su Mano izquierda, al Padre Eterno, por la caída,  destrucción y castigo de todos ustedes. Amén.<br>
+<br>
+Ponerse de pie al rezar estas oraciones.<br>
+ Mensaje de Nuestro Señor a Bernabé (5/07/1998).<br>
+ Donde quiera que se viere alguna cruz como esa, se ha de bendecir con el crucifijo o una cruz.<br>
+ <br>
+¡Sangre Preciosa de mi Señor Jesucristo, Reina<br>
+en mí, y en las vidas de todos los hombres! Amén.<br>
+<br>
+ORACIÓN PARA LA PROTECCIÓN
+Y UNIDAD DEL REBAÑO<br>
+Padre Eterno, yo Te ofrezco las Heridas, los Dolores y la Preciosa Sangre de los Sagrados Pies de Tu Hijo, nuestro Señor y Maestro, por todos los hombres  que están vagando como ovejas sin pastor, por este bosque tenebroso. Protégelos de las legiones satánicas y dales la Paz, para que sean uno y, unidos a la Santa Iglesia Católica, lo mismo que el clavo unió los Pies de mi Señor y Salvador Jesucristo. Amén.<br>
+¡Preciosa Sangre de Jesucristo,
+Reina por siempre! Amén.<br>
+<br>
+ORACIÓN PARA REFUGIARSE EN EL
+SAGRADO COSTADO DE JESUCRISTO<br>
+¡Oh, Padre Amado, Dios de Abraham, de Isaac y Jacob! Que protegiste a los antiguos israelitas bajo Tus Santas Alas, en la aridez del frío y en el cálido desierto: Yo Te ofrezco la Santa Muerte de mi Maes-tro y Salvador Jesucristo, por la protección de Tu pueblo  que está disperso por todo el mundo.<br>
+Que Su Sangre y Agua nos laven y fortalezcan; nos guarden y purifiquen, para que encontremos Refugio en el Sagrado Costado de Tu Hijo, que está abierto para todos los hombres. Amén.
+¡Sagrado Costado de Jesucristo, sé mi Refugio seguro! Amén.<br>
+ORACIÓN PARA LA LIBERACIÓN<br>
+<br>
+DE LAS MALDICIONES ANCESTRALES<br>
+¡Padre Eterno, Tú eres el Único Dios Inmortal, Dios que es Amor, Misericordia y Bondad! Mira a Tu Unigénito Hijo, Jesucristo, y ten Misericordia. Yo Te ofrezco el Dolor de Su Flagelación, atado a la columna, Sus Llagas y Su Sangre, por todo Tu pueblo  que está bajo el peso de la maldición, debida a los pecados de sus ancestros, y a su desobediencia; rompiendo la alianza que habían hecho Contigo.<br>
+Libéranos a través de la Flagelación que padeció Tu Hijo; sánanos por Sus Santas Llagas, y sálvanos mediante Su Sangre Preciosa. Amén.<br>
+¡Sangre Preciosa de Jesucristo, libéranos<br>
+de todas las maldiciones ancestrales!<br>
+¡Santas Llagas de Jesucristo,
+sanen nuestras heridas del pasado!<br>
+¡Por Tu Flagelación, séllanos<br>
+con Tu Sangre Preciosa! Amén.<br>
+<br>
+ORACIÓN PARA CONSERVAR LA FE<br>
+¡Omnipotente y Omnisciente Dios Padre Crea-dor, Dios de Elías y de los Profetas! Mira la Sagrada Cabeza de Tu Unigénito Hijo y ten Misericordia. Levántate y salva a Tu pueblo: Yo Te ofrezco el Dolor, la Vergüenza, las Llagas y la Preciosa Sangre de la Sagrada Cabeza de Tu Hijo, por todas las personas  que estamos viviendo en estos tiempos de la gran tribulación. Fortalece nuestra Fe por medio de las burlas de que fue objeto Tu Hijo Jesucristo, y sálvanos a través de la Preciosa Sangre que brotó de Su Sagrada Cabeza. Que por los Méritos de Sus Padecimientos, aprendamos a sufrir en Él y a morir en Él. Amén.<br>
+¡Santas Torturas de Jesucristo,<br>
+aumenten nuestra Fe! Amén.<br>
+<br>
+ORACIÓN PARA LA MANIFESTACIÓN
+DE LA DIVINA VOLUNTAD<br>
+Padre Eterno, Tú eres el Creador y Autor de la vida. Tú amas al mundo que creaste. Es por esto que enviaste a Tu Hijo Único a redimir al mundo, a fin de que viniera a nosotros Tu Reino. Mira a Tu Hijo y levántate de Tu Trono, y con el Poder de Tu Diestra, salva a Tu pueblo: Yo Te ofrezco todos los Sufri-mientos, los Dolores y la Muerte de Tu Hijo Unigénito, a Quien Tú amas, por Tu Triunfo y Reinado sobre la Tierra. Que a través de la Preciosa Sangre de Tu Hijo, selles Tu Nueva Alianza con nosotros y atraigas a toda la humanidad  a la Perfecta Obediencia de Tu Santa Voluntad. Amén.<br>
+¡Preciosa Sangre de Jesucristo, Reina por siempre!<br>
+¡Agonizante Jesucristo, que se haga la
+Voluntad del Padre sobre la Tierra! Amén.<br>
+<br>
+ORACIÓN PARA SOBRELLEVAR
+EL CASTIGO VENIDERO<br>
+Padre Amado y Misericordioso, Tu Deseo es que todos los hombres se salven. Mira bondadosamente a Tu Hijo escarnecido y condenado por los hombres, que sufrió tantas torturas, y sigue sufriendo por los pecados de Tu pueblo.<br>
+Mira lo que el pecado ha hecho a Tu Hijo Unigénito: Yo Te ofrezco las Torturas, el Repudio y la Vergüenza que sufrió Tu Hijo Jesucristo, para que todos  los que estamos viviendo en estos días de maldad, tengamos la Fe necesaria para sobrellevar las pruebas y la paciencia para soportar los sufrimientos. Que a través de los Dolores de Tu Hijo Único, po-damos luchar hasta el final. Amén.<br>
+¡Qué las Torturas de nuestro Señor
+Jesucristo, aumenten nuestra Fe!<br>
+¡Preciosa Sangre de Jesucristo, sálvanos! Amén.<br>
+<br>
+ORACIÓN POR LOS QUE HAN
+ABANDONADO LA FE<br>
+Eterno y Amado Padre, mira bondadosamente a Tu Hijo Unigénito. Mira la pesada Cruz que pre-pararon para Tu Hijo y ten Misericordia de Tu pueblo: Yo Te ofrezco los Dolores, los Sufrimientos y la Sangre Preciosa de Tu Hijo Jesucristo, Emmanuel, por toda la gente  que ha abandonado su Fe, y por los que la abandonarán en las colinas y valles de este mundo. Que por las Caídas que sufrió Tu Hijo bajo la Cruz, tengan la fortaleza de levantarse nuevamente y de permanecer firmes en la verdadera Fe.<br>
+A través del Océano de Su Sangre Preciosa, derramada bajo la Cruz por las calles de Jerusalén, fortalece a todos aquellos que desean hacer Tu Voluntad. Amén.<br>
+¡Sangre Preciosa de Jesucristo,<br>
+fortalece nuestras almas débiles! Amén.<br>
+<br>
+ORACIÓN PARA PEDIR EL REINO
+DE GLORIA SOBRE LA TIERRA<br>
+¡Oh, Amado y Misericordioso Padre, que todo lo sabes, que eres Todopoderoso, el Alfa y el Omega, el Padre Eterno que creó todas las cosas! Tu Naturaleza Te impide desamparar a Tus hijos. Mira bondado-samente a Tu Hijo Unigénito, Jesucristo, Quien vino a salvar a los hombres y a traer Tu Reino a la Tierra: Te ofrecemos todas las Agonías, Torturas, Dolores y la Sangre Preciosa de Tu Hijo Jesucristo, con el fin de vencer  a los enemigos de la Santa Cruz de Salvación, el Anticristo y el Dragón Rojo, que están luchando contra la Verdad, ahora y al final de estos tiempos.<br>
+Que a través de la Preciosa Sangre de nuestro Redentor, y por Su último Aliento sobre la Tierra, desaparezcan como espuma expuesta al sol, para que Tu Reino venga pronto sobre la Tierra. Amén.<br>
+¡Preciosa Sangre de Jesucristo,
+venga a nosotros Tu Reino! Amén.<br>
+<br>
+ORACIÓN CONTRA LOS PECADOS
+DE LA CARNE<br>
+Padre Santo y Misericordioso, Tu Hijo Unigénito está desnudo en la Cruz a la vista de todos los hombres, para que Tu pueblo conozca y tema Tu Santa Ley. Acepta mi humilde oración por todo Tu pueblo  que vive en fornicación y adulterio, para que a través de la deshonra y vergüenza que soportó Tu Hijo Único, toques sus vidas.<br>
+Que ellos, por los Méritos de la Sangre Preciosa de Tu Hijo Jesucristo, la cual Te suplico caiga sobre sus cabezas, para que se conviertan y se salven, a través de Su Humillación se arrepientan. Amén.<br>
+¡Preciosa Sangre y Agua del Sagrado<br>
+Corazón de Jesucristo, Te adoramos!<br>
+¡Sálvanos y purifícanos! Amén.<br>
+<br>
+ORACIÓN PARA BAUTIZAR
+A LOS BEBÉS ABORTADOS<br>
+Padre Celestial, Tu Amor es Eterno. Por Tu Amor Infinito salvaste al mundo a través de Tu Hijo Unigénito, Jesucristo. Mira a Tu Único Hijo sobre la Cruz, Sangrando sin cesar por amor a Su pueblo, y perdónanos. Purifica y Bautiza,  en el Nombre del Padre, y del Hijo, y del Espíritu Santo, con la Preciosa Sangre y Agua que brotó del Sagrado Costado de Tu Hijo, cuando colgaba Muerto en la Cruz para sal-varnos, a todos los niños inocentes que han sido abortados.<br>
+Que a través de la Santa Muerte de Jesucristo, ellos reciban la Vida Eterna; que por Sus Benditas Llagas sean sanados y por Su Sangre Preciosa sean liberados, para que se regocijen junto a todos los Santos y Santas en el Cielo. Amén.<br>
+¡Preciosa Sangre y Agua del Sagrado<br>
+Costado de Jesucristo, purifica a la Iglesia!<br>
+¡Lávanos, límpianos! Amén.<br>
+9 La sangre de los bebés no nacidos “conmueve al Cielo, más aún que la sangre de Abel”, dice el vidente que Jesús le ha dicho.<br>
+ACTO DE REPARACIÓN<br>
+Padre Eterno, yo Te ofrezco todas las Heridas de Tu Amadísimo Hijo Jesucristo, los Dolores y Agonías de Su Sacratísimo Corazón y la Preciosísima Sangre que brotó de todas Sus Heridas, en reparación por mis pecados, y los pecados del mundo entero (TRES VECES). Amén.<br>
+<br>
+PODEROSA INVOCACIÓN
+PARA PEDIR PROTECCIÓN <br>
+¡Adoración! ¡Adoración! ¡Adoración, Sangre de Jesucristo, oh, Arma Poderosa!<br>
+¡Adoración! ¡Adoración! ¡Adoración a Tu Sangre Preciosa!<br>
+Misericordioso Jesucristo Agonizante, derrama Tu Sangre Preciosa sobre las almas. Satisface nues-tra sed y vence al enemigo. Amén.<br>
+¡Poderosa Sangre de Salvación!
+Combate al enemigo
+(TRES VECES). Amén.<br>
+<br>
+ORACIÓN PARA QUE EL NUEVO ISRAEL  RECONOZCA EL VALOR DEL PRECIO DE SU REDENCIÓN<br>
+<br>
+(Eclesiástico 36, 1-17)
+<br>
+(Por favor, rezar diariamente)<br>
+<br>
+Ten piedad de nosotros, Señor, Dios del Universo;<br>
+mira, y siembra Tu Temor sobre todas las naciones.<br>
+Levanta Tu Mano contra las potencias paganas,<br>
+para que vean Tu Poder.<br>
+Así como les mostraste Tu Santidad al castigarnos,<br>
+Muéstranos así también Tu Gloria, castigándolos<br>
+a ellos: para que sepan, como nosotros lo sabemos,<br>
+que no hay otro Dios fuera de Ti, Señor.<br>
+Renueva los prodigios y haz otros milagros,<br>
+manifiesta el Poder de Tu Mano y de Tu Brazo.<br>
+Despierta Tu Furor y derrama Tu Cólera,<br>
+destruye al adversario y aniquila al enemigo.<br>
+Acelera la hora de Tu Visita y recuerda Tu Jura-<br>
+mento, para que podamos celebrar Tus Grandezas.<br>
+Que los opresores de Tu Pueblo vayan a la ruina y<br>
+que Tu Fuego vengador devores a sus sobrevivientes.<br>
+<br>
+ Esta invocación también ha sido recomendada por Nuestro Señor, para decirla al final del Exorcismo de San Miguel Arcángel, publicado por orden del Papa León XIII, el cual Nuestro Señor ha ordenado sea recitado diariamente en nuestros hogares, en estos tiempos del mal.<br>
+<br>
+ Que significa el mundo entero.<br>
+Aplasta la cabeza de los jefes enemigos,<br>
+que dicen: „Nadie más que nosotros.‟<br>
+Reúne a todas las Tribus de Jacob,<br>
+devuélveles su herencia como al principio.<br>
+Ten piedad, Señor, del Pueblo llamado con Tu Nombre, de Israel, a quien igualaste con el Primogénito.<br>
+Ten compasión de Tu Santa Ciudad de Jerusalén,<br>
+lugar de Tu Reposo.<br>
+Llena a Sión de Tu Alabanza y, de Tu Gloria,<br>
+Tu Santuario.<br>
+Confirma Tus Promesas a Tus primeros hijos,<br>
+mantén las profecías dichas en Tu Nombre.<br>
+Premia a los que en Ti esperan,<br>
+y que Tus Profetas sean hallados verídicos.<br>
+Escucha, Señor, la súplica de Tus servidores,<br>
+confirmando la bendición de Aarón a Tu pueblo,<br>
+y que todos en la tierra reconozcan<br>
+que Tú eres el Señor, el Dios Eterno.<br>
+<br>
+¡Preciosa Sangre de Jesucristo,<br>
+purifica a la Iglesia! ¡Lávanos, límpianos!<br>
+(TRES VECES)<br>
+Padre Nuestro y Avemaría.<br>
+<br>
+Gloria al Padre, y al hijo, y al Espíritu Santo (TRES VECES). Por infinitos siglos de los si-glos. Amén.  <br>
+            </p>
+        </div>
+
+
+    </section>
+
+    <!-- PIE DE PÁGINA -->
+    <footer id="recursos">
+        <p>[DATOS EXTRA]</p>
+        <p style="margin-top: 0.5rem; opacity: 0.7;">[LA HORA DE GETSEMANÍ<br>
+Finalmente, Nuestro Señor hace un llamado a todos sus escogidos para que permanezcan con „Él‟, cada jueves, de 11:00 pm a 3:00 am del viernes (o por lo menos una hora dentro de este período). En este tiempo, se pueden llevar a cabo los cinco componentes de la Devoción a la Preciosísima Sangre, junto con la Santa Misa y la bendición (si fuera posible).<br>
+En esta Hora de Getsemaní, los devotos com-partirán la Agonía experimentada por Jesús en el Huerto de Getsemaní (Huerto de Los Olivos). La in-tención es obtener la Gracia para soportar el gran Castigo, y mantenerse firmes en la fe.<br>
+Las siguientes oraciones se deben decir durante la Hora de Getsemaní:<br>
+I. Rosario a la Santísima Virgen María.<br>
+II. Santo Rosario a la Preciosa Sangre / Letanías.<br>
+III. Oración de Consagración a la Preciosa Sangre.<br>
+IV. Oraciones de Consolación y Adoración.<br>
+V. Oraciones de Reparación a Jesucristo Agoni-zante (Los Siete Llamados Angustiosos)<br>
+VI. Otras Oraciones de Intercesión, llamadas tam-bién Oraciones Místicas de Nuestro Señor Je-sucristo.<br>
+VII. La Misa Votiva de la Preciosa Sangre y expo-sición del Santísimo Sacramento, (cuando sea posible).<br>
+Para los que lleven a cabo la Hora de Getsemaní, hay promesas especiales de Gracia. Además, Jesús ha dicho que los que son fieles a esta Hora, no tendrán nada que temer al anticristo.<br>
+<br>
+EL SELLO<br>
+A esta Devoción a la Preciosísima Sangre, el Cielo ha vinculado un preciado y poderoso regalo para sus devotos… EL GRAN SELLO DE DIOS (el Taber-náculo viviente en nuestros corazones). Es una marca espiritual concedida a los devotos de la Sangre Pre-ciosa, contra el sello del enemigo, el 666. La „Última Misericordia‟, sostiene el vidente, es un „Gran Sello‟ de la Sangre Preciosa, que protegerá del anticristo (el Sello de la Sangre contra el sello del mal).<br>
+Este Sello de Dios, concede a los devotos fortaleza espiritual para resistir todas las tenta-ciones de satanás, y soportar los sufrimientos que vengan a través del anticristo. Este Sello se consigue permaneciendo en estado de Gracia Santificante, especialmente en los períodos especificados por nuestro Señor, cuando los Ángeles recorran la Tierra para otorgarlo.<br>
+El „Sello‟ se concede cada Viernes del año, parti-cularmente durante la Cuaresma. Pero también, desde el Segundo Viernes de Diciembre, continuando todos los Viernes de ese mes, hasta el Primer Viernes de Enero. Y cada Viernes del gran mes de Julio (el mes dedicado a la Sangre Preciosa).<br>
+Para obtener el Sello, se debe participar de los Sacramentos, principalmente de la Confesión y de la Eucaristía; haber llevado a cabo cinco meses conse-cutivos de „Horas de Getsemaní‟, y procurar recibir el Sello de Protección en el momento de la Consagración del Vino, durante la Misa. Los devotos reciben el Sello en la ardua lucha por permanecer en estado de Gracia Santificante, particularmente en los períodos señala-dos para el Sello.<br>
+<br>
+LLAMADO A LA SANTIDAD<br>
+La Devoción a la Preciosa Sangre, es un llamado diario a la santidad. Los devotos deben rezar diaria-mente, por lo menos, el Rosario a la Preciosa Sangre (después del Rosario de la Santísima Virgen), las Letanías, la Consagración y las Oraciones Místicas o de Intercesión.<br>
+Esta Devoción es un Arma esencial contra satanás y sus espíritus malignos. Más que todo, la Devoción es una manera de vivir. El Señor la describe como… „el camino de la aridez y del desierto‟, lleno de cruces. Nos recuerda que solamente a través de la Cruz, puede un alma alcanzar la tierra de felicidad (el Cielo). Cualquier otro camino nos llevará al infierno.<br>
+Es un llamado santo a los católicos y a todos los cristianos que viven hoy en el mundo corrupto, lleno de engaños de satanás, a que regresen a la verdadera fe. A través de esta Devoción, nuestro Señor ha anunciado el comienzo del Triunfo del Inmaculado Corazón de María, y Su Glorioso Reinado sobre la Tierra.<br>
+La humanidad debería señalar el día 14 de Septiembre, como la Fiesta del Triunfo de los Cora-zones de Amor. Así lo ha pedido el Señor. Lo que queda por suceder en los días venideros, es la confrontación final entre el Bien y el Mal, que dará paso a una Nueva Era. Cada Oración, cada Himno de esta Devoción, ha venido directamente del Cielo.<br>
+<br>
+EL GRAN MES DE JULIO<br>
+Jesús también ha pedido que hagamos tres Nove-nas muy importantes en el mes de Julio. Las mismas son como sigue:<br>
+1) Del 1 al 9 de Julio. Novena a la Preciosa Sangre, en honor a los Nueve Coros de Ángeles.<br>
+2) Del 13 al 21 de Julio, en honor a la Santísima Trinidad.<br>
+3) Del 23 al 31 de Julio, por Israel.<br>
+<br>
+ORACIONES DE LAS NOVENAS<br>
+I. Rosario a la Santísima Virgen María.<br>
+II. Santo Rosario a la Preciosa Sangre / Letanías.<br>
+III. Oración de Consagración a la Preciosa Sangre.<br>
+IV. Oraciones de Consolación y Adoración.<br>
+V. Oraciones de Reparación a Jesucristo Agoni-zante (Los Siete Llamados Angustiosos).<br>
+VI. Otras Oraciones de Intercesión, llamadas Ora-ciones Místicas de Nuestro Señor Jesucristo.<br>
+<br>
+LOS MENSAJES RECIBIDOS
+POR BERNABÉ NWOYE<br>
+Al entrar en las muy aguardadas horas de oscu-ridad, predichas por muchos profetas católicos, los verdaderos hijos de Dios se enfrentan a un fuerte reto. La Iglesia Católica está sufriendo la más grande traición, de parte de pérfidos saboteadores (maso-nes), que se han infiltrado y alteran la auténtica Doctrina y Enseñanzas de la Iglesia, para crear la apostasía final (Cf. Daniel 9:21, Mateo 24:15 y II Tesalonicenses 2:3).<br>
+Ahora, como nunca antes, se está apresurando todo, para lograr un único gobierno mundial, y la „necesidad‟ de identificar a todos en el mundo, con una marca universal (el microchip precursor de la marca de la bestia).<br>
+En el mundo secular, la injusticia social y política reina por doquier, junto con la codicia, avaricia, lujuria, y un endurecimiento general de los corazones hacia las cosas de Dios. Con todas estas señales o signos evidentes, la batalla entre el Bien y el Mal está establecida. El Padre Eterno, sabiendo por lo que tiene que pasar Su remanente, ha tomado ventaja sobre los poderes del infierno, ofreciéndonos la Devoción a la Sangre Preciosa.<br>
+De todos los lugares escogidos por el Cielo para plantar una semilla de santidad, donde tenga lugar el inicio de la Victoria Final de la Iglesia, Nigeria fue la escogida. Desde Julio de 1995 hasta el presente, nuestro Señor Jesucristo ha estado apareciendo a un estudiante universitario, llamado Bernabé Nwoye, de Olo, Estado de Enugu, Nigeria. A través de este vi-dente, nuestro Señor nos presenta el Arma final, a todos Sus hijos, para poder soportar y sobrellevar el gran Castigo.<br>
+REVELACIONES CON APROBACIÓN ECLESIÁSTICA PARCIAL<br>
+Los Mensajes recibidos por Bernabé Nwoye, contienen elementos controversiales, pero han reci-bido el Nihil Obstat oficial del Reverendo Stephen Obiukwu, una autoridad arquidiocesana. Este Libro de Oraciones, dictado por Jesús a Bernabé, ha recibido el Imprimatur del Obispo Ayo María Atoyebi, de la Diócesis de Llorín. El Obispo Anthony Mbuji, de la Diócesis de Nwoye, designó una comisión que expresó ciertas reservas acerca de los Mensajes, pero concluyó que coinciden ampliamente con la Doctrina Católica. La Devoción a la Preciosa Sangre ha sido instituida en la Diócesis, y se lleva a cabo todos los Jueves.<br>
+La mayoría de los Mensajes fueron recibidos durante la Exposición del Santísimo Sacramento, en la parroquia del vidente, la Iglesia de San José, Enugu, Nigeria. Los Mensajes recibidos son siempre re-visados y aprobados por el director espiritual de Bernabé, el Reverendo Bonifacio Onah, antes de ser leídos a los presentes durante las Apariciones. Los Mensajes desde 1997 a 2000 fueron revisados por una Comisión Teológica, ordenada por el Obispo Antonio Mbuji, de Enugu. Todos ellos han recibido el Nihil Obstat del Reverendo Franciscano, Esteban Obiukwu, encargado de la Propagación de la Fe.]</p>
+    </footer>
+
+</body>
+</html>
